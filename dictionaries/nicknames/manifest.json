@@ -1,0 +1,14 @@
+{
+  "format": "quiettheme-nicknames",
+  "schemaVersion": 1,
+  "version": 3,
+  "file": "names.tsv",
+  "sourcesFile": "names.json",
+  "count": 156,
+  "aliasCount": 159,
+  "bytes": 6994,
+  "sha256": "d47cc99a0e3e1ef075d76a2fc9b6cdd7d4a69dce06d32c684fe8dd29bd24954b",
+  "sourcesSha256": "d83964edcfd05c6a1c633d568caaa8bd8da52f86c0e172bda969d4c543e2010a",
+  "updatedAt": "2026-12-05T15:33:49.721Z",
+  "notes": "本轮外号与别称词库v3；仓库原v1/v2汉英词库归档不变。独立四列格式，个人修改优先。"
+}
