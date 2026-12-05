@@ -1,0 +1,29 @@
+{
+  "format": "quiettheme-dictionary",
+  "schemaVersion": 1,
+  "version": 4,
+  "file": "zh-en.tsv",
+  "count": 2680,
+  "bytes": 56821,
+  "sha256": "7402e187cf49f73c04a87e6caa1bda9d2263a0a83cf83e66a61f3c88f3777f27",
+  "updatedAt": "2026-12-05T15:46:37.887Z",
+  "notes": "v4合并v2汉英词库与v3外号库：2680条汉英词条，156个角色/159项别称；完整关联见dictionary.json。旧版客户端仅同步汉英部分。",
+  "nicknames": {
+    "format": "quiettheme-nicknames",
+    "schemaVersion": 1,
+    "file": "character-nicknames.tsv",
+    "sourcesFile": "nickname-sources.json",
+    "count": 156,
+    "aliasCount": 159,
+    "bytes": 6994,
+    "sha256": "d47cc99a0e3e1ef075d76a2fc9b6cdd7d4a69dce06d32c684fe8dd29bd24954b",
+    "sourcesSha256": "11a6b159c28c6df3434bff08200beb451f89df0d8ff1a5664fa8299f3d669b79"
+  },
+  "bundle": {
+    "file": "dictionary.json",
+    "format": "quiettheme-unified-dictionary",
+    "schemaVersion": 1,
+    "bytes": 303320,
+    "sha256": "38c5ae75eb2340afaf104b0f013526ff3a6724bba18c0fd01ca51f3f61b9d9b5"
+  }
+}

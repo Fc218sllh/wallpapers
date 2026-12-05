@@ -1,0 +1,45 @@
+{
+  "version": 4,
+  "sourceCommit": "db25923530c58f7b16adb2eea1a925768323f38e",
+  "translationSourceVersion": 2,
+  "nicknameSourceVersion": 3,
+  "previousTranslations": 2677,
+  "translations": 2680,
+  "characters": 156,
+  "aliases": 159,
+  "addedTranslations": [
+    {
+      "en": "Fischl (Genshin Impact)",
+      "zh": "菲谢尔"
+    },
+    {
+      "en": "Lucy (Zenless Zone Zero)",
+      "zh": "露西"
+    },
+    {
+      "en": "Mutsuki (Blue Archive)",
+      "zh": "睦月"
+    }
+  ],
+  "retainedNameVariants": [
+    {
+      "en": "Bronya Zaychik",
+      "translation": "布洛妮娅",
+      "characterName": "布洛妮娅·扎伊切克",
+      "handling": "保留v2释义，v3完整名保留在角色记录中"
+    },
+    {
+      "en": "Theresa Apocalypse",
+      "translation": "德丽莎",
+      "characterName": "德丽莎·阿波卡利斯",
+      "handling": "保留v2释义，v3完整名保留在角色记录中"
+    }
+  ],
+  "mergeRule": "旧汉英释义不覆盖；补充缺失正式名称；外号按角色和游戏保存，不压成冲突的两列词条",
+  "oldArchivesPreserved": [
+    1,
+    2,
+    3
+  ],
+  "noPaidApiCalls": true
+}

@@ -1,0 +1,3000 @@
+{
+  "format": "quiettheme-nicknames",
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "scope": "沿用九款游戏既有角色名单快照；外号不保证存在，不自动猜测。相同游戏、相同英文主体合并形态以减少重复请求。",
+  "verification": "DeepSeek Search证据和模型归属核对；未逐条人工确认，保留来源，不自动发布",
+  "items": [
+    {
+      "id": "arknights:char_010_chen",
+      "en": "Ch'en",
+      "zh": "陈",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "陈sir",
+          "kind": "完整中文名或名称变体",
+          "url": "https://www.9game.cn/mrfz/9299456.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "1-07 13:45:44 明日方舟干员外号攻略 陈：陈sir/老陈 近卫局尊称陈为陈sir； 怀雅和星熊和陈的关系亲密，称呼她为老陈。 # 明日方舟号"
+        }
+      ],
+      "members": [
+        "arknights:char_010_chen"
+      ]
+    },
+    {
+      "id": "arknights:char_1012_skadi2",
+      "en": "Skadi the Corrupting Heart",
+      "zh": "浊心斯卡蒂",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "红蒂",
+          "kind": "外号或称号",
+          "url": "https://www.taptap.cn/moment/464732177255366709#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "昵称弄的云里雾里的，现在整理一下，新人可以看看。 红蒂：浊心斯卡蒂 【昵称】干员们的昵称 - 明日方舟综合讨论 - TapTap 明日方舟论坛 # 【昵称】"
+        }
+      ],
+      "members": [
+        "arknights:char_1012_skadi2"
+      ]
+    },
+    {
+      "id": "arknights:char_1013_chen2",
+      "en": "Ch'en the Holungday",
+      "zh": "假日威龙陈",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "水陈",
+          "kind": "外号或称号",
+          "url": "https://www.vgover.com/news/231817",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "量干员外号都是谐音梗 再剩下的多为网络梗和剧情梗 假日威龙陈因为用水枪攻击所以叫水陈。 而赤刃明宵陈则与之对应叫火陈。 不过随着维什戴尔上线，...这些词也就成为两位干员的外"
+        }
+      ],
+      "members": [
+        "arknights:char_1013_chen2"
+      ]
+    },
+    {
+      "id": "arknights:char_1016_agoat2",
+      "en": "Eyjafjalla the Hvít Aska",
+      "zh": "纯烬艾雅法拉",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异羊",
+          "kind": "本名或别称",
+          "url": "https://moegirl.icu/%E7%BA%AF%E7%83%AC%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "纯烬艾雅法拉 - 萌娘百科 万物皆可萌的百科全书 - 纯烬艾雅法拉 # 纯烬艾雅法拉 基本资料 代号 | 纯烬艾雅法拉 Eyjafjalla the Hvít Aska 純燼エイヤフィヤトラ 本名 | 阿黛尔·瑙曼 Adele Naumann 别号 | 纯艾、异羊、奶羊、Eyjaberry 纯烬艾雅法拉是游戏《明日方舟》及其衍生作品的登场角色。 # 纯"
+        }
+      ],
+      "members": [
+        "arknights:char_1016_agoat2"
+      ]
+    },
+    {
+      "id": "arknights:char_102_texas",
+      "en": "Texas",
+      "zh": "德克萨斯",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "德狗",
+          "kind": "外号或称号",
+          "url": "https://m.ali213.net/news/gl2408/1479047.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "舟干员外号大全 5、拉普兰德=拉狗，幽灵鲨=鲨鲨，德克萨斯=德狗。 明日方舟是一款塔防二游，玩家可以使用很多的干员来战斗，并且大部分的干员都有自己独特的外"
+        }
+      ],
+      "members": [
+        "arknights:char_102_texas"
+      ]
+    },
+    {
+      "id": "arknights:char_1020_reed2",
+      "en": "Reed the Flame Shadow",
+      "zh": "焰影苇草",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "焰苇",
+          "kind": "外号或称号",
+          "url": "https://www.taptap.cn/moment/464732177255366709#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "昵称弄的云里雾里的，现在整理一下，新人可以看看。 焰苇：焰影苇草 【昵称】干员们的昵称 - 明日方舟综合讨论 - TapTap 明日方舟论坛 # 【昵称】"
+        }
+      ],
+      "members": [
+        "arknights:char_1020_reed2"
+      ]
+    },
+    {
+      "id": "arknights:char_1023_ghost2",
+      "en": "Specter the Unchained",
+      "zh": "归溟幽灵鲨",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "归鲨",
+          "kind": "外号或称号",
+          "url": "http://jump2.bdimg.com/p/7808920935?pid=143876189628",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "浊心斯卡蒂大家都叫红蒂 假日威龙陈大家都叫水陈 那归溟幽灵鲨到底应该叫什么呢 难道就一直叫异格鲨鲨吗 归鲨 鲨鲨2.0 幽冥傻啊 冥鲨 特鲨 幽冥鲨 职业特性+名字，傀鲨。 新鲨 新鲨 明日方.."
+        }
+      ],
+      "members": [
+        "arknights:char_1023_ghost2"
+      ]
+    },
+    {
+      "id": "arknights:char_1026_gvial2",
+      "en": "Gavial the Invincible",
+      "zh": "百炼嘉维尔",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格嘉维尔",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?diff=1241754&oldid=1008153&title=%e6%98%8e%e6%97%a5%e6%96%b9%e8%88%9f/%e6%a2%97#3",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "和“饿了吗（么）”的谐音，...其中“宜”字来源于百炼嘉维尔在NGA的常用称呼“宜家”<ref>百炼嘉维尔是[[明日方舟|嘉维尔]]的异格形态，因此也被称为“异格嘉维尔”，缩写为“异嘉”，为了打字方便而常写为“宜家”。 此外，由于组合名称分别为“舒肤佳”和“"
+        }
+      ],
+      "members": [
+        "arknights:char_1026_gvial2"
+      ]
+    },
+    {
+      "id": "arknights:char_1027_greyy2",
+      "en": "Greyy the Lightningbearer",
+      "zh": "承曦格雷伊",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格雷伊",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=39788112&page=2&_fp=81&forder_by=postdatedesc&rand=337",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "名字里有“伊”这个字 罗德岛战斗情报中心 格雷伊&承曦格雷伊:so，你用过我几次 你可以开一级异格雷伊的模组体验一下 感觉晨曦格雷伊… 本来就是，狙队内部迷迭香唯一的优势就是有阻挡... [闲"
+        }
+      ],
+      "members": [
+        "arknights:char_1027_greyy2"
+      ]
+    },
+    {
+      "id": "arknights:char_1028_texas2",
+      "en": "Texas the Omertosa",
+      "zh": "缄默德克萨斯",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格德克萨斯",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=1&tid=39393855&rand=372",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "命名 2024-02-25 17:01 还有张飞 缄默德克萨斯→异格德克萨斯→异德→翼德→张飞…… [原帖] # [闲谈交流]细数一下那些很逗的干员昵称 ## 明日方"
+        }
+      ],
+      "members": [
+        "arknights:char_1028_texas2"
+      ]
+    },
+    {
+      "id": "arknights:char_103_angel",
+      "en": "Exusiai",
+      "zh": "能天使",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "阿能",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=18013746&page=1&rand=557#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "# [大工程施工中] 舟游“黑话”汇总帖 [A] 阿能：6星狙击干员[能天使]的昵称 啊噗噜派(及其他类似写法)：6星狙击干员[能天使]的战斗语音“apple pie"
+        }
+      ],
+      "members": [
+        "arknights:char_103_angel"
+      ]
+    },
+    {
+      "id": "arknights:char_1032_excu2",
+      "en": "Executor the Ex Foedere",
+      "zh": "圣约送葬人",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格送葬人",
+          "kind": "外号或称号",
+          "url": "https://www.bilibili.com/opus/802705958840041492",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "6.3） 水月肉鸽结束贺图 祝贺巅峰计划825分 异格送葬人的外号 【明日方舟】晚间随谈（6.3） 水月肉鸽结束贺图 祝贺巅峰计划825分 异格送葬人的外号 编辑于 2023年06月03日 11:08 3.异格送葬人的外号： 异格送葬人名字为圣约送葬人 于是出现了各类奇怪的外号： 圣约送葬人=圣葬=肾脏=腰子哥 【明日方舟】晚间随谈（6.3"
+        },
+        {
+          "name": "圣葬",
+          "kind": "外号或称号",
+          "url": "https://www.bilibili.com/opus/802705958840041492",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_1032_excu2"
+      ]
+    },
+    {
+      "id": "arknights:char_1033_swire2",
+      "en": "Swire the Elegant Wit",
+      "zh": "琳琅诗怀雅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格诗怀雅",
+          "kind": "外号或称号",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzY4MzEzMDI5Nw==&mid=2247484072&idx=2&sn=1f46a8ca1c262889a378fbe53d9dd929",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "身的名字就行了。这就是第二个命名规则，异格简化。 琳琅诗怀雅，是诗怀雅的异格，可以简称异格诗怀雅。 # 【明日方舟】黑话昵称大解析！ 明日方舟的角色名过于复杂，各种五六个字的外国名，沟通"
+        }
+      ],
+      "members": [
+        "arknights:char_1033_swire2"
+      ]
+    },
+    {
+      "id": "arknights:char_1036_fang2",
+      "en": "Fang the Fire-Sharpened",
+      "zh": "历阵锐枪芬",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格芬",
+          "kind": "外号或称号",
+          "url": "https://www.skland.com/article?id=2886431",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "3·中国 本篇为先锋篇 芬：三星芬，与其异格形态-历阵锐枪芬作区分 历阵锐枪芬：异格芬，因其为本格干员-芬的异格形态 # 明日方舟干员简称/爱称/外号/黑话盘点——先锋篇 舍予"
+        }
+      ],
+      "members": [
+        "arknights:char_1036_fang2"
+      ]
+    },
+    {
+      "id": "arknights:char_1038_whitw2",
+      "en": "Lappland the Decadenza",
+      "zh": "荒芜拉普兰德",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "异格拉普兰德",
+          "kind": "外号或称号",
+          "url": "https://www.skland.com/article?id=2337589",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "荒芜拉普兰德的外号是什么！ - 明日方舟 荒芜拉普兰德的外号是什么！ 2024-10-26 · 湖北 我有一个大胆的想法，异格拉普兰德是高台，要不就叫她高德吧 芜，通无；芜德，即寡德；荒芜拉普兰德，进而可称寡德之人，简称寡人"
+        }
+      ],
+      "members": [
+        "arknights:char_1038_whitw2"
+      ]
+    },
+    {
+      "id": "arknights:char_112_siege",
+      "en": "Siege",
+      "zh": "推进之王",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "推王",
+          "kind": "本名或别称",
+          "url": "https://www.skland.com/article?id=2886431",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "对话时能明白各个称呼所代指的干员。 本篇为先锋篇 推进之王：维娜，因其本名为维娜 推王，简称 # 明日方舟干员简称/爱称/外号/黑话盘点——先锋篇 舍予 版主 2025-05-"
+        }
+      ],
+      "members": [
+        "arknights:char_112_siege"
+      ]
+    },
+    {
+      "id": "arknights:char_113_cqbw",
+      "en": "W",
+      "zh": "W（明日方舟）",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "达不溜",
+          "kind": "本名或别称",
+          "url": "https://moegirl.icu/W(%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F)##1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "W - 萌娘百科 万物皆可萌的百科全书 - W # W 基本资料 代号 本名 | 维什戴尔[1] 别号 | W酱、达不溜、 W是上海鹰角网络科技有限公司制作的游戏《明日方舟》及其衍生作品的登场角色。 # W 基"
+        }
+      ],
+      "members": [
+        "arknights:char_113_cqbw"
+      ]
+    },
+    {
+      "id": "arknights:char_124_kroos",
+      "en": "Kroos",
+      "zh": "克洛丝",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "克天使",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/wenda/1195237.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "关游戏信息。 【三星及以下干员】 玫兰莎：玫剑圣 克洛丝：克天使、kokodayo 版本：8.5.7.... # 明日方舟有什么外号 游戏玩家想要了解“明"
+        }
+      ],
+      "members": [
+        "arknights:char_124_kroos"
+      ]
+    },
+    {
+      "id": "arknights:char_128_plosis",
+      "en": "Ptilopsis",
+      "zh": "白面鸮",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "白咕咕",
+          "kind": "外号或称号",
+          "url": "https://www.biubiu001.com/news/8044.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": " 明日方舟干员绰号汇总，这人几个人的绰号多到可怕 白面鸮：白面、咕咕、白咕咕 白面鸮完备的名称常常有人念不出现的，实际上是鸮（xiao）因此通常如此的人物怕念错看起来"
+        }
+      ],
+      "members": [
+        "arknights:char_128_plosis"
+      ]
+    },
+    {
+      "id": "arknights:char_134_ifrit",
+      "en": "Ifrit",
+      "zh": "伊芙利特",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小火龙",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/mrfz/10364799.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": ":33:52 1、史尔特尔=42，艾雅法拉=小羊，伊芙利特=小火龙，塞雷亚=塞爹，安洁莉娜=杰哥，赫拉格=老爷子，斯卡蒂=虎鲸，陈=肠粉龙，煌=煌猫，棘刺="
+        }
+      ],
+      "members": [
+        "arknights:char_134_ifrit"
+      ]
+    },
+    {
+      "id": "arknights:char_140_whitew",
+      "en": "Lappland",
+      "zh": "拉普兰德",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "拉狗",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/mrfz/10364799.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "10:33:52 ## 明日方舟干员外号汇总 5、拉普兰德=拉狗，幽灵鲨=鲨鲨，德克萨斯=德狗。 # 明日方舟干员外号汇总 作者：互联网 来源：游戏500"
+        }
+      ],
+      "members": [
+        "arknights:char_140_whitew"
+      ]
+    },
+    {
+      "id": "arknights:char_147_shining",
+      "en": "Shining",
+      "zh": "闪灵",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "剑圣",
+          "kind": "外号或称号",
+          "url": "https://m.prts.wiki/w/%e6%98%8e%e6%97%a5%e6%96%b9%e8%88%9f%e9%bb%91%e8%af%9d%c2%b7%e6%a2%97%c2%b7%e6%88%90%e5%8f%a5/%e5%b9%b2%e5%91%98%c2%b7%e8%b5%84%e6%96%99%e7%9b%b8%e5%85%b3/%e5%89%91%e5%9c%a3(%e9%97%aa%e7%81%b5)",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "明日方舟黑话·梗·成句/干员·资料相关/剑圣(闪灵) ## 名词解释 指干员闪灵。 来自干员档案资料三： 我还要告诉你们，她是我见过最强的剑"
+        }
+      ],
+      "members": [
+        "arknights:char_147_shining"
+      ]
+    },
+    {
+      "id": "arknights:char_150_snakek",
+      "en": "Cuora",
+      "zh": "蛇屠箱",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "龟龟",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/z/arknights/content/06082019/145352139.shtml",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "3 作者：黑喵游妮 来源：头条 手机订阅 神评论 蛇屠箱：自闭箱/龟龟 原型是闭壳乌龟，所以有了龟龟的外号，同时其二技能使用后看起来跟自闭一样，所以有了这个外号"
+        }
+      ],
+      "members": [
+        "arknights:char_150_snakek"
+      ]
+    },
+    {
+      "id": "arknights:char_1502_crosly",
+      "en": "Crownslayer",
+      "zh": "弑君者",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "君君",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/index.php?title=%E5%BC%91%E5%90%9B%E8%80%85&variant=zh-sg#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "弑君者 # 弑君者 基本资料 代号 | 弑君者 Crownslayer クラウンスレイヤー 本名 | 柳德米拉·伊里尼奇娜 别号 | 君君、柳夏、 弑君者，本名柳德米拉·伊里尼奇娜，是上海鹰角网络科技有限公司制作的游戏《明日方舟"
+        }
+      ],
+      "members": [
+        "arknights:char_1502_crosly"
+      ]
+    },
+    {
+      "id": "arknights:char_180_amgoat",
+      "en": "Eyjafjalla",
+      "zh": "艾雅法拉",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小羊",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/mrfz/10364799.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_180_amgoat"
+      ]
+    },
+    {
+      "id": "arknights:char_2013_cerber",
+      "en": "Ceobe",
+      "zh": "刻俄柏",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小刻",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?title=%E5%88%BB%E4%BF%84%E6%9F%8F&variant=zh-hk#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "刻俄柏 - 萌娘百科 萬物皆可萌的百科全書 # 刻俄柏 基本資料 代號 | 刻俄柏 Ceobe ケオベ 別號 | 佩洛小姐、小刻、克格勃、「很傻的狗」、氪二百、 萌點 | 過膝靴、巨乳、吃貨、天然呆、獸娘、狗子、左撇子"
+        }
+      ],
+      "members": [
+        "arknights:char_2013_cerber"
+      ]
+    },
+    {
+      "id": "arknights:char_202_demkni",
+      "en": "Saria",
+      "zh": "塞雷娅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "塞爹",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=3&tid=18013746&rand=633",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "] (2019-07-25 14:34) 塞主任/塞爹：6星重装干员[塞雷娅]的昵称，源自人物设定。 我感觉塞爹这个说法要么是对干员效用超过预期的感叹语句用，如：“塞"
+        }
+      ],
+      "members": [
+        "arknights:char_202_demkni"
+      ]
+    },
+    {
+      "id": "arknights:char_2024_chyue",
+      "en": "Chongyue",
+      "zh": "重岳",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "大哥",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=43123760&page=1&rand=825#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "多，这就是我们一年一度连更大型炎国电视剧的能力吗 重岳：大哥(游戏内外体感上最多的称呼)、哥(虽然有时没有明指但是好像提到粥里的哥都会想到)、宗师、爷"
+        }
+      ],
+      "members": [
+        "arknights:char_2024_chyue"
+      ]
+    },
+    {
+      "id": "arknights:char_206_gnosis",
+      "en": "Gnosis",
+      "zh": "灵知",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "灵芝",
+          "kind": "外号或称号",
+          "url": "https://www.douban.com/group/topic/262898165/?_i=4130754hJtNPGV#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "我还在玩舟 就会更新的😎 更：sp指异格 辅助 灵知：灵芝 # 闲着无聊 来个流传较广的干员昵称合集 ### momo 2022-03-22 14:"
+        }
+      ],
+      "members": [
+        "arknights:char_206_gnosis"
+      ]
+    },
+    {
+      "id": "arknights:char_208_melan",
+      "en": "Melantha",
+      "zh": "玫兰莎",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "玫剑圣",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/news/4299399.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "希望对各位小伙伴们有所帮助。 【三星及以下干员】 玫兰莎：玫剑圣 # 《明日方舟》新版本全干员外号是什么 明日方舟干员外号汇总 来源：逗游作者：互联网时间"
+        }
+      ],
+      "members": [
+        "arknights:char_208_melan"
+      ]
+    },
+    {
+      "id": "arknights:char_213_mostma",
+      "en": "Mostima",
+      "zh": "莫斯提马",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小莫",
+          "kind": "外号或称号",
+          "url": "https://acgdir.cc/gamezl/202302/25720_3.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": " 2023-02-07 来源:acgdir.cc 莫斯提马 小莫/蓝天使：名字简称，根据莫斯提马的种族和主色调得名。 马：up主kirito光因智械危机，"
+        }
+      ],
+      "members": [
+        "arknights:char_213_mostma"
+      ]
+    },
+    {
+      "id": "arknights:char_220_grani",
+      "en": "Grani",
+      "zh": "格拉尼",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小马",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/wenda/1195237.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "号”的相关游戏信息。 【五星干员】 凛冬：斯大凛 格拉尼：小马 版本：8.5.7.1更新：2026-10-29 # 明日方舟有什么外号 游戏玩家想要了解"
+        }
+      ],
+      "members": [
+        "arknights:char_220_grani"
+      ]
+    },
+    {
+      "id": "arknights:char_248_mgllan",
+      "en": "Magallan",
+      "zh": "麦哲伦",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "麦麦",
+          "kind": "外号或称号",
+          "url": "https://www.douban.com/group/topic/262898165/?_i=4130754hJtNPGV#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "我还在玩舟 就会更新的😎 更：sp指异格 辅助 麦哲伦：小企鹅、麦麦、麦当劳 # 闲着无聊 来个流传较广的干员昵称合集 ### momo 2022-03-22"
+        },
+        {
+          "name": "企鹅",
+          "kind": "外号或称号",
+          "url": "https://www.douban.com/group/topic/262898165/?_i=4130754hJtNPGV#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_248_mgllan"
+      ]
+    },
+    {
+      "id": "arknights:char_249_mlyss",
+      "en": "Muelsyse",
+      "zh": "缪尔赛思",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "缪缪",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?diff=1170793#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "缪尔赛思：修订间差异 - 本站页面（多半）转载自萌娘百科的同名页面，依CC BY-NC-SA 4.0引入，贡献者可以在历史页查询 # 缪尔赛思：修订间差异 |别号=缪缪<del>弱小又无助只求生存的小可怜<ref>一次和塞雷娅交谈时自称</ref>、壶中精灵"
+        }
+      ],
+      "members": [
+        "arknights:char_249_mlyss"
+      ]
+    },
+    {
+      "id": "arknights:char_263_skadi",
+      "en": "Skadi",
+      "zh": "斯卡蒂",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "蒂蒂",
+          "kind": "外号或称号",
+          "url": "https://www.bilibili.com/opus/407304105307161802",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": " 2020年07月02日 14:27 # 干员篇 斯卡蒂：蒂蒂、先蒂（带一点贬义和调侃，因为后面又出了温蒂所以一些玩家这么称呼来区分） 温蒂：蒂蒂（可能"
+        }
+      ],
+      "members": [
+        "arknights:char_263_skadi"
+      ]
+    },
+    {
+      "id": "arknights:char_272_strong",
+      "en": "Jaye",
+      "zh": "孑",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "孑哥",
+          "kind": "完整中文名或名称变体",
+          "url": "https://moegirl.uk/%e5%ad%91#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "孑 - 萌娘百科 万物皆可萌的百科全书 # 孑 老板好，我叫孑。 基本资料 代号 | Jaye ジェイ 别号 | 子、孑哥、 萌点 | 刀、兽耳、反差萌、伤疤、口罩、小贩、三白眼 干员编号 | LM14 孑是游戏"
+        }
+      ],
+      "members": [
+        "arknights:char_272_strong"
+      ]
+    },
+    {
+      "id": "arknights:char_279_excu",
+      "en": "Executor",
+      "zh": "送葬人",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "阿葬",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/index.php?title=%E9%80%81%E8%91%AC%E4%BA%BA&oldid=1250950#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_279_excu"
+      ]
+    },
+    {
+      "id": "arknights:char_286_cast3",
+      "en": "Castle-3",
+      "zh": "Castle-3（明日方舟）",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小车",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/wenda/1195237.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_286_cast3"
+      ]
+    },
+    {
+      "id": "arknights:char_291_aglina",
+      "en": "Angelina",
+      "zh": "安洁莉娜",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "洁哥",
+          "kind": "外号或称号",
+          "url": "https://www.skland.com/article?id=6039501",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "【干员科普·安洁莉娜】在楼宇间滑翔的信使少女 - 明日方舟 三、关于“洁哥”这个外号 安洁莉娜在玩家社群中有个流传极广的外号——“洁哥”。 这个外号的来源很有趣：它"
+        }
+      ],
+      "members": [
+        "arknights:char_291_aglina"
+      ]
+    },
+    {
+      "id": "arknights:char_293_thorns",
+      "en": "Thorns",
+      "zh": "棘刺",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "鸡翅",
+          "kind": "外号或称号",
+          "url": "https://m.bilibili.com/opus/767285801568436262",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "以下出场少的，不常用的就不列入） 先锋： 近卫： 棘刺｜六星：鸡翅（谐音）、海胆 明日方舟｜干员常用简称 本简称以常用的、常听到为主，若简称过长的名称则暂不"
+        }
+      ],
+      "members": [
+        "arknights:char_293_thorns"
+      ]
+    },
+    {
+      "id": "arknights:char_300_phenxi",
+      "en": "Fiammetta",
+      "zh": "菲亚梅塔",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "肥鸭",
+          "kind": "外号或称号",
+          "url": "https://moegirl.icu/%E8%8F%B2%E4%BA%9A%E6%A2%85%E5%A1%94#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "菲亚梅塔 - 萌娘百科 万物皆可萌的百科全书 - 菲亚梅塔 # 菲亚梅塔 基本资料 别号 | 肥鸭、菲尼克斯[2]、小菲[3]、神选监工、坟墓骑士、黏性超人、秘藏守望者、独臂电锯侠、苦难陈"
+        }
+      ],
+      "members": [
+        "arknights:char_300_phenxi"
+      ]
+    },
+    {
+      "id": "arknights:char_308_swire",
+      "en": "Swire",
+      "zh": "诗怀雅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小老虎",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/wenda/1195237.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "arknights:char_308_swire"
+      ]
+    },
+    {
+      "id": "arknights:char_350_surtr",
+      "en": "Surtr",
+      "zh": "史尔特尔",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "42姐",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/mrfz/4718488.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "明日方舟42姐是谁 42姐外号对应角色介绍 # 明日方舟42姐是谁 42姐外号对应角色介绍 来源：快吧游戏作者：互联网时间：2020-09-27 03:38:00 ### 明日方舟史尔特尔为什么叫42姐 为什么明日方舟出的这个新干员史尔特尔叫42姐呢，这其中有什么梗吗？ 启示理"
+        }
+      ],
+      "members": [
+        "arknights:char_350_surtr"
+      ]
+    },
+    {
+      "id": "arknights:char_358_lisa",
+      "en": "Suzuran",
+      "zh": "铃兰",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "小狐狸",
+          "kind": "外号或称号",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzAwMjYxNTQ3OA==&mid=2649452114&idx=1&sn=0232d80f7afc5d8c48f4558db9541960",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "卜笑死 玩家：背一筐萝卜笑死 三：背着一筐胡萝卜 铃兰是游戏内的一名六星辅助干员，她在2020年7月通过君影轻灵卡池加入罗德岛，在故事集沃伦姆德的薄暮中登场，很快就迎来了危机合约利刃行动的考验，小狐狸作为泛用拐也是不负众望地展现了她的实力。根据立绘和档案判断，铃兰的原型是东亚神话传说中的九"
+        }
+      ],
+      "members": [
+        "arknights:char_358_lisa"
+      ]
+    },
+    {
+      "id": "arknights:char_4027_heyak",
+      "en": "Ho'olheyak",
+      "zh": "霍尔海雅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "雅雅",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=3&tid=36119699&rand=364",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "[无聊氵]霍尔海雅的外号定了吗 直接叫肥肥蛇 以后大概率是鸭子姐 胖大海老师 雅雅吧，虽然觉得举高高也挺有说法的 饭盒姐 南宫问雅( 风女 海鸭。。 海子姐 讨论厨力就叫雅"
+        }
+      ],
+      "members": [
+        "arknights:char_4027_heyak"
+      ]
+    },
+    {
+      "id": "arknights:char_4064_mlynar",
+      "en": "Młynar",
+      "zh": "玛恩纳",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "叔叔",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/content/05282024/182116741.shtml",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "8:21:17 评论0 此后比较典型的代表应该就是玛恩纳了，这是有正经名字的，但是讨论的时候一般说玛恩纳的情况不多，大多时候都是直接称呼叔叔，这个叫法更加的广泛和普及一些，毕竟算是剧情名一直暴露的典型，就算是换成无光或者是沉锐的代"
+        }
+      ],
+      "members": [
+        "arknights:char_4064_mlynar"
+      ]
+    },
+    {
+      "id": "arknights:char_4116_blkkgt",
+      "en": "Degenbrecher",
+      "zh": "锏",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "黑骑士",
+          "kind": "外号或称号",
+          "url": "https://wapbaike.baidu.com/item/%E9%94%8F/59649014?structureClickId=59649014&structureId=1fc949136040891d62aa39e0&structureItemId=4cc6a4b8e86eb4cd09f960d3&lemmaFrom=starMapTop&fromModule=lemma_starMap-top#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "锏（游戏《明日方舟》中的角色）_百度百科 - 搜词条 锏 游戏《明日方舟》中的角色 锏是游戏《明日方舟》中的六星近卫干员，于2023年12月5日实装 原型为卡西米尔三届骑士竞赛冠军“黑骑士”。 外文名 Degenbrecher 别名 黑骑士 明日方舟 角色简介 形象设定 锏，在"
+        }
+      ],
+      "members": [
+        "arknights:char_4116_blkkgt"
+      ]
+    },
+    {
+      "id": "arknights:char_426_billro",
+      "en": "Carnelian",
+      "zh": "卡涅利安",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "卡姐",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/%e5%8d%a1%e6%b6%85%e5%88%a9%e5%ae%89#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "卡涅利安 - 本站页面（多半）转载自萌娘百科的同名页面，依CC BY-NC-SA 4.0引入，贡献者可以在历史页查询 # 卡涅利安 基本资料 代号 | 卡涅利安 Carnelian カーネリアン 别号 | 玛瑙[1]、卡姐、卡子姐、大蜜蜡、卡咩、大咩 卡涅利安是游戏《明日方舟》及其衍生作品的登场角色。 本站页面"
+        }
+      ],
+      "members": [
+        "arknights:char_426_billro"
+      ]
+    },
+    {
+      "id": "arknights:char_459_tachak",
+      "en": "Tachanka",
+      "zh": "战车",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "机枪哥",
+          "kind": "本名或别称",
+          "url": "https://zh.moegirl.org.cn/%e6%88%98%e8%bd%a6%28%e6%98%8e%e6%97%a5%e6%96%b9%e8%88%9f%29#4",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "战车 - 萌娘百科 万物皆可萌的百科全书 本条目介绍的是明日方舟与彩虹六号：围攻的联动干员。 彩虹小队成员，代号战车。 基本资料 代号 | 战车 Tachanka 本名 | 亚历山大·塞纳维耶夫 Alexsandr Senaviev 别号 | Lord、机枪哥、枪卡 战车，本名亚历山大·塞纳维耶夫，是游戏《明日方舟》及其衍生作品的登场角色。 I'm"
+        }
+      ],
+      "members": [
+        "arknights:char_459_tachak"
+      ]
+    },
+    {
+      "id": "arknights:char_472_pasngr",
+      "en": "Passenger",
+      "zh": "异客",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "客师傅",
+          "kind": "外号或称号",
+          "url": "http://mp.weixin.qq.com/s?__biz=Mzg5MzE5NDU0OQ==&mid=2247497714&idx=2&sn=7cd09ef0deaa0077af2213a03613caec",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "明日方舟：为什么六星异客的外号是神 没想到如今他真的成神了 # 明日方舟：为什么六星异客的外号是神 没想到如今他真的成神了 异客的外号一开始是客师傅，主要是用来嘲讽异客伤害太差劲，太刮痧，所以获取的这个外号，但是很明显这个外号很文雅但是不"
+        }
+      ],
+      "members": [
+        "arknights:char_472_pasngr"
+      ]
+    },
+    {
+      "id": "arknights:char_474_glady",
+      "en": "Gladiia",
+      "zh": "歌蕾蒂娅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "歌蒂",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?title=%E6%AD%8C%E8%95%BE%E8%92%82%E5%A8%85&diff=1072586&oldid=1047440#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "歌蕾蒂娅：修订间差异 # 歌蕾蒂娅：修订间差异 ## 2023年10月5日 (四) 22:26的版本 基本资料 代号 | 歌蕾蒂娅 Gladiia グレイディーア 别号 | 剑鱼[2]、Lady、二队长、拉蒂、歌蒂[3]、师姐、 歌蕾蒂娅是游戏《明日方舟》及其衍生作品的登场角色。 本站页面（多半）转载自"
+        }
+      ],
+      "members": [
+        "arknights:char_474_glady"
+      ]
+    },
+    {
+      "id": "arknights:char_485_pallas",
+      "en": "Pallas",
+      "zh": "帕拉斯",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "牛牛",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?target=%e5%b8%95%e6%8b%89%e6%96%af&title=%e5%b8%95%e6%8b%89%e6%96%af#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "帕拉斯 - 萌娘百科 万物皆可萌的百科全书 # 帕拉斯 基本资料 代号 | 帕拉斯 Pallas パラス 别号 | 牛姐、牛牛、 萌点 | 祭司、酒鬼、话痨、神性、角、黑色连裤袜、谜语人 帕拉斯是游戏《明日方舟》及其"
+        }
+      ],
+      "members": [
+        "arknights:char_485_pallas"
+      ]
+    },
+    {
+      "id": "hsr:1104",
+      "en": "Gepard",
+      "zh": "杰帕德",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "杰哥",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/z/xqtd/content/01072025/162439152.shtml",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "新闻导语 ### 崩坏星穹铁道角色外号大全 19、杰帕德：杰哥 / 和希露瓦是姐弟。 # 崩坏星穹铁道角色外号大全 2025-01-07 16:24:3"
+        }
+      ],
+      "members": [
+        "hsr:1104"
+      ]
+    },
+    {
+      "id": "hsr:1204",
+      "en": "Jing Yuan",
+      "zh": "景元",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "景元元",
+          "kind": "完整中文名或名称变体",
+          "url": "https://baike.baidu.com/item/%E6%99%AF%E5%85%83/61171892?bst=1793468810.b9cd5ac1aaf69147#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "景元 - 景元 # 景元 游戏《崩坏：星穹铁道》中的5星角色 景元，游戏《崩坏：星穹铁道》中的智识命途雷属性5星角色。 [1-2] 中文名 景元 外文名 Jing Yuan 别 名 景元元、将军大人 《崩坏：星穹铁道》 ### 神君 # 景元 游戏《崩坏：星穹铁道》中的5星角色"
+        }
+      ],
+      "members": [
+        "hsr:1204"
+      ]
+    },
+    {
+      "id": "hsr:1205",
+      "en": "Blade",
+      "zh": "刃",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "点刀哥",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/z/xqtd/content/01072025/162439152.shtml",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "hsr:1205"
+      ]
+    },
+    {
+      "id": "hsr:1206",
+      "en": "Sushang",
+      "zh": "素裳",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "李大枕头",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%B4%A0%E8%A3%B3/60985382?bst=1795530807.6b0639f9ac3b0c93",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "素裳 # 素裳 游戏《崩坏：星穹铁道》中的4星角色 素裳，游戏《崩坏：星穹铁道》中的4星角色 [5]，开服常驻角色，于2023年5月17日首次概率提升。 [8] 中文名 素裳 外文名 Sushang [5-6] 别 名 李素裳、李大枕头、热心市民李女士、裳裳、云骑美少女 # 素裳 游戏《崩坏：星穹铁道》中的4星角色 素裳，游"
+        }
+      ],
+      "members": [
+        "hsr:1206"
+      ]
+    },
+    {
+      "id": "hsr:1210",
+      "en": "Guinaifen",
+      "zh": "桂乃芬",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "小桂子",
+          "kind": "本名或别称",
+          "url": "https://baike.baidu.com/item/%E6%A1%82%E4%B9%83%E8%8A%AC/63247518?bst=1795376421.fa3489866afb9bfe#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "桂乃芬 # 桂乃芬 游戏《崩坏：星穹铁道》中的四星角色 桂乃芬，游戏《崩坏：星穹铁道》中的四星火属性虚无命途角色。 [2] 中文名 桂乃芬 [2] 别 名 格妮薇儿 [2]、小桂子 [3]、贵奶粉 本名“格妮薇儿”，“桂乃芬”是好友素裳为她起的仙舟名。 # 桂乃芬 游戏"
+        }
+      ],
+      "members": [
+        "hsr:1210"
+      ]
+    },
+    {
+      "id": "hsr:1211",
+      "en": "Bailu",
+      "zh": "白露",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "龙女",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%99%BD%E9%9C%B2/62093984?bst=1795688413.68d9ac92a30d60a5#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "白露 # 白露 游戏《崩坏：星穹铁道》及其衍生作品中的角色 白露是游戏《崩坏：星穹铁道》及其衍生作品中的角色，仙舟“罗浮”丹鼎司的医士 [1]，持明族的“衔药龙女”，药到病除的名医。 中文名 白露 外文名 Bailu 백로 [5] 别 名 衔药龙女 登"
+        }
+      ],
+      "members": [
+        "hsr:1211"
+      ]
+    },
+    {
+      "id": "hsr:1509",
+      "en": "Gilgamesh",
+      "zh": "吉尔伽美什",
+      "game": "崩坏：星穹铁道",
+      "aliases": [
+        {
+          "name": "金闪闪",
+          "kind": "本名或别称",
+          "url": "https://zh.moegirl.org.cn/%e5%90%89%e5%b0%94%e4%bc%bd%e7%be%8e%e4%bb%80(%e6%98%9f%e7%a9%b9%e9%93%81%e9%81%93)##2",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "吉尔伽美什 - 愿此行，终抵群星 基本资料 本名 吉尔伽美什 外文名 英：Gilgamesh 日：ギルガメッシュ 韩：길가메시 别号 金闪闪 吉尔伽美什是米哈游制作的游戏《崩坏：星穹铁道》与《Fate/stay night [Un"
+        }
+      ],
+      "members": [
+        "hsr:1509"
+      ]
+    },
+    {
+      "id": "genshin:10000002",
+      "en": "Kamisato Ayaka",
+      "zh": "神里绫华",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "小乌龟",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "细的外号大全，感兴趣的伙伴们一起来看看吧。 32、神里绫华：神里/小乌龟 # 原神角色外号大全 来源：游侠网（app）作者：互联网时间：2024-12-17 02"
+        }
+      ],
+      "members": [
+        "genshin:10000002"
+      ]
+    },
+    {
+      "id": "genshin:10000003",
+      "en": "Jean",
+      "zh": "琴",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "琴团长",
+          "kind": "完整中文名或名称变体",
+          "url": "https://www.9game.cn/yuanshen/10708534.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "们一起来看看吧。 ### 原神角色外号大全 40、琴：团长/琴团长 # 原神角色外号大全 作者：互联网 来源：游侠网（app） 发布时间：2024-12-1"
+        }
+      ],
+      "members": [
+        "genshin:10000003"
+      ]
+    },
+    {
+      "id": "genshin:10000006",
+      "en": "Lisa",
+      "zh": "丽莎",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "丽莎阿姨",
+          "kind": "完整中文名或名称变体",
+          "url": "https://a.9game.cn/news/9228367.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "上具有传播影响力，但其中没有包含侮辱角色的名称。 丽莎：丽莎阿姨、图书管理员、蔷薇魔女 # 4.1版本萌新必读攻略 关于角色的别名 来源：17173作者："
+        }
+      ],
+      "members": [
+        "genshin:10000006"
+      ]
+    },
+    {
+      "id": "genshin:10000016",
+      "en": "Diluc",
+      "zh": "迪卢克",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "卢姥爷",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/yuanshen/9521181.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "哪个角色叫这个外号 原神卢姥爷是谁 - 哪个角色叫这个外号 原神卢姥爷是谁 # 哪个角色叫这个外号 原神卢姥爷是谁 那么卢姥爷究竟指哪名角色呢? 原神卢姥爷是哪个? 至于为什么被称之为卢姥爷，其实这源自于剧情中的一个称呼，在剧情中迪卢克经常被叫做【迪卢克姥爷】，于是玩家为了方便称呼就将其简称为【卢姥爷】，和某主播lbw自然是"
+        }
+      ],
+      "members": [
+        "genshin:10000016"
+      ]
+    },
+    {
+      "id": "genshin:10000020",
+      "en": "Razor",
+      "zh": "雷泽",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "狼崽",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "伴们一起来看看吧。 ### 原神角色外号大全 5、雷泽：狼崽子 # 原神角色外号大全 来源：游侠网（app）作者：互联网时间：2024-12-17 0"
+        }
+      ],
+      "members": [
+        "genshin:10000020"
+      ]
+    },
+    {
+      "id": "genshin:10000022",
+      "en": "Venti",
+      "zh": "温迪",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "卖唱的",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000022"
+      ]
+    },
+    {
+      "id": "genshin:10000024",
+      "en": "Beidou",
+      "zh": "北斗",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "北斗船长",
+          "kind": "完整中文名或名称变体",
+          "url": "https://moegirl.icu/%e5%8c%97%e6%96%97%28%e5%8e%9f%e7%a5%9e%29#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "北斗 - 萌娘百科 万物皆可萌的百科全书 - 北斗 # 北斗 基本信息 本名 | 北斗 别号 | 龙王、大姐头、北斗船长、北斗姐 所属团体 | 南十字船队 | ” 北斗是米哈游研发的游戏《原神》及其衍生作品的登"
+        }
+      ],
+      "members": [
+        "genshin:10000024"
+      ]
+    },
+    {
+      "id": "genshin:10000026",
+      "en": "Xiao",
+      "zh": "魈",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "降魔大圣",
+          "kind": "本名或别称",
+          "url": "https://baike.baidu.com/item/%E9%AD%88/56177285?bst=1794018775.5d84472bfc4e7dab#1#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "魈 # 魈 魈，原名金鹏，游戏《原神》中的5星风系角色，命之座为金翅鹏王座，持有长柄武器，中文配音为kinsen，日文配音为松冈祯丞，守护璃月港的“三眼五显仙人”之一，美号“降魔大圣”，妙称“护法夜叉大将”。 [16] [21-23] 别 名 称 号 # 魈 游戏《原神》"
+        }
+      ],
+      "members": [
+        "genshin:10000026"
+      ]
+    },
+    {
+      "id": "genshin:10000030",
+      "en": "Zhongli",
+      "zh": "钟离",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "岩王帝君",
+          "kind": "本名或别称",
+          "url": "https://ol.3dmgame.com/gl/176181_2.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "者：小QIANG - 编辑：小幢 二、璃月篇 9.钟离 钟老爷子：爱称 岩王帝君/帝君/岩王爷：璃月人对钟离的敬称 摩拉克斯：钟离本名。 # 原神角色外号有哪些 时间：2"
+        },
+        {
+          "name": "钟老爷子",
+          "kind": "本名或别称",
+          "url": "https://ol.3dmgame.com/gl/176181_2.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "者：小QIANG - 编辑：小幢 二、璃月篇 9.钟离 钟老爷子：爱称 岩王帝君/帝君/岩王爷：璃月人对钟离的敬称 摩拉克斯：钟离本名。 # 原神角色外号"
+        }
+      ],
+      "members": [
+        "genshin:10000030"
+      ]
+    },
+    {
+      "id": "genshin:10000031",
+      "en": "Fischl (Genshin Impact)",
+      "zh": "菲谢尔",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "皇女",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000031"
+      ]
+    },
+    {
+      "id": "genshin:10000033",
+      "en": "Tartaglia",
+      "zh": "达达利亚",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "公子",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/yuanshen/10708534.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "细的外号大全，感兴趣的伙伴们一起来看看吧。 25、达达利亚：公子/达达鸭/玩具销售员/提款机 # 原神角色外号大全 作者：互联网 来源：游侠网（app） "
+        }
+      ],
+      "members": [
+        "genshin:10000033"
+      ]
+    },
+    {
+      "id": "genshin:10000037",
+      "en": "Ganyu",
+      "zh": "甘雨",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "椰羊",
+          "kind": "外号或称号",
+          "url": "https://app.ali213.net/gl/1576689.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "们一起来看看吧。 ### 原神角色外号大全 24、甘雨：椰羊/王小美/冰安柏 原神角色外号大全 2024-12-17 17:36:44 原神中拥有着众"
+        }
+      ],
+      "members": [
+        "genshin:10000037"
+      ]
+    },
+    {
+      "id": "genshin:10000039",
+      "en": "Diona",
+      "zh": "迪奥娜",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "猫猫",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000039"
+      ]
+    },
+    {
+      "id": "genshin:10000052",
+      "en": "Raiden Shogun",
+      "zh": "雷电将军",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "雷神",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/yuanshen/10708534.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000052"
+      ]
+    },
+    {
+      "id": "genshin:10000058",
+      "en": "Yae Miko",
+      "zh": "八重神子",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "屑狐狸",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10594410.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "原神八重神子为什么叫屑狐狸-原神屑狐狸是谁 ### 原神八重神子为什么叫屑狐狸 首先屑狐狸的“狐狸”不难理解，因为神"
+        }
+      ],
+      "members": [
+        "genshin:10000058"
+      ]
+    },
+    {
+      "id": "genshin:10000060",
+      "en": "Yelan",
+      "zh": "夜兰",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "夜天后",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yuanshen/10708534.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000060"
+      ]
+    },
+    {
+      "id": "genshin:10000064",
+      "en": "Yun Jin",
+      "zh": "云堇",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "云先生",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E4%BA%91%E5%A0%87/58889920?bst=1795339701.bc5f49d76774110d#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "云堇 - 云堇 # 云堇 游戏《原神》及其衍生作品中的角色 云堇，游戏《原神》及其衍生作品中的角色，“云翰社”现任当家主事，集剧作与演唱能力于一身的璃月戏曲名角 [4]，被人尊称为“云先生” [104。 Yun Jin（英文） 雲菫（うんきん，日文） 别 名 红毹婵娟、云先生 "
+        }
+      ],
+      "members": [
+        "genshin:10000064"
+      ]
+    },
+    {
+      "id": "genshin:10000065",
+      "en": "Kuki Shinobu",
+      "zh": "久岐忍",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "忍姐",
+          "kind": "外号或称号",
+          "url": "https://wapbaike.baidu.com/item/%E4%B9%85%E5%B2%90%E5%BF%8D/60627539?structureClickId=60627539&structureId=6774351a02a043499b3356e2&structureItemId=3bad0e02d77d984ecbee90bd&lemmaFrom=starMapTop&fromModule=lemma_starMap-top#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "genshin:10000065"
+      ]
+    },
+    {
+      "id": "genshin:10000073",
+      "en": "Nahida",
+      "zh": "纳西妲",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "草神",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%BA%B3%E8%A5%BF%E5%A6%B2/61673329?svcp_stk=1_ZKOiokncs11xhDNRUOI7VH9irTZVpeN19Qm519JsAiDXVddpcrDWl7KfK4uuhFMuFuB4s2BNblEfPlu4WMf6iVHrKeWvAF2Lzm0AfhJrqM2EAmNdoO5x8drJAfJUxYuvYipJb-zOjuUB6TFDYL_UV_3GgBkRpOEnIFjBdjtbmKM%3D&bst=1795437737.0212a7283cae12ec#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "纳西妲 - 纳西妲 # 纳西妲 游戏《原神》及其衍生作品中的角色 纳西妲（Nahida），米哈游出品的游戏《原神》及其衍生作品中的角色，真名布耶尔，“尘世七执政”中的草神，被须弥人给予“小吉祥草王”的爱称 [77]。 中文名 纳西妲 外文名 Nahida 别 "
+        }
+      ],
+      "members": [
+        "genshin:10000073"
+      ]
+    },
+    {
+      "id": "genshin:10000075",
+      "en": "Wanderer",
+      "zh": "流浪者",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "散兵",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%e6%b5%81%e6%b5%aa%e8%80%85/62118849?lemmaFrom=lemma_content_starMap_relation&fromModule=lemma_relation-starMap&lemmaIdFrom=66238484&svcp_stk=1_g9Wft5z-38cR59hXYelHJLlm5NKI3lwexPeZWvt2JrYC9K2N2s3SQu0cKy37sAMy-qTakm4z0h5r7LODhhZoXdr6MAoZsRcBIImJyxuH-D2zDU3YwptJNo1NaPKNEx-QoCfKcKfZ_xevZuXLCNntk9lZxftR-A9FT94R9wqq0W2IzsIrpMQrK3E5vEAgWDPY&bst=1791923413.88578d94f3c56ced#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "流浪者 # 流浪者 游戏《原神》中的角色 中文名 流浪者 外文名 Wanderer 别 名 倾奇者（Kabukimono）、散兵（Balladeer）、斯卡拉姆齐（Scaramouche）、国崩（Kunikuzushi"
+        }
+      ],
+      "members": [
+        "genshin:10000075"
+      ]
+    },
+    {
+      "id": "genshin:10000078",
+      "en": "Alhaitham",
+      "zh": "艾尔海森",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "海哥",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/news/9228367.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "上具有传播影响力，但其中没有包含侮辱角色的名称。 艾尔海森：大shu记官、海参、草刻晴、海哥 # 4.1版本萌新必读攻略 关于角色的别名 来源：17173作者：互联网时间：2023-"
+        }
+      ],
+      "members": [
+        "genshin:10000078"
+      ]
+    },
+    {
+      "id": "genshin:10000087",
+      "en": "Neuvillette",
+      "zh": "那维莱特",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "水龙王",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E9%82%A3%E7%BB%B4%E8%8E%B1%E7%89%B9/62030519?bst=1794774351.66c882ac9e53a0ba#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "那维莱特 - 那维莱特 # 那维莱特 游戏《原神》及其衍生作品中的角色 那维莱特，米哈游出品的游戏《原神》及其衍生作品中的角色，枫丹最高审判官 [1]，水龙王 [37， 中文名 那维莱特 外文名 Neuvillette 别 名 谕告的潮音 [5]、"
+        }
+      ],
+      "members": [
+        "genshin:10000087"
+      ]
+    },
+    {
+      "id": "genshin:10000089",
+      "en": "Furina",
+      "zh": "芙宁娜",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "水神",
+          "kind": "外号或称号",
+          "url": "https://wapbaike.baidu.com/item/%E8%8A%99%E5%AE%81%E5%A8%9C%C2%B7%E5%BE%B7%C2%B7%E6%9E%AB%E4%B8%B9/63688326?fromtitle=%E8%8A%99%E5%AE%81%E5%A8%9C&fromid=63096882#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "芙宁娜·德·枫丹 - 搜词条 芙宁娜·德·枫丹 芙宁娜（游戏《原神》及其衍生作品中的角色）一般指本词条 芙宁娜·德·枫丹，米哈游出品的游戏《原神》及其衍生作品中的角色，魔神名芙卡洛斯 外文名 别名 芙卡洛斯（Focalors）、 水之魔神、 水神（Hydro Archon）、 正义之神（God of Justice）、 不休独舞 芙宁"
+        }
+      ],
+      "members": [
+        "genshin:10000089"
+      ]
+    },
+    {
+      "id": "genshin:10000093",
+      "en": "Xianyun",
+      "zh": "闲云",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "留云借风真君",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/index.php?title=%E9%97%B2%E4%BA%91&oldid=1414172#5",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "闲云 - 萌娘百科 万物皆可萌的百科全书 # 闲云 基本信息 本名 | 闲云 别号 | 留云借风真君[1] 留云真君、留云、留云阿姨[2]、闲云姨[3]、擅长聊天的留云同学、擅长聊天真君、狠"
+        }
+      ],
+      "members": [
+        "genshin:10000093"
+      ]
+    },
+    {
+      "id": "genshin:10000098",
+      "en": "Clorinde",
+      "zh": "克洛琳德",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "克姐",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=43091089&topid=806043200&page=1&rand=557",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "[游戏杂谈] 晚安，克姐 # [游戏杂谈] 晚安，克姐 ## 原神 枫丹pv本来对克洛琳德一点抽取欲望都没有的，4.7被元素爆发惊艳到了，加上优秀的跑团传说任务和在B站刷了很多克姐"
+        }
+      ],
+      "members": [
+        "genshin:10000098"
+      ]
+    },
+    {
+      "id": "genshin:10000106",
+      "en": "Mavuika",
+      "zh": "玛薇卡",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "火神",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%8E%9B%E8%96%87%E5%8D%A1/64644406?fromtitle=%E6%88%98%E4%BA%89%E4%B9%8B%E7%A5%9E&fromid=62738995&bst=1795375387.81ce378c3f27f387#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "玛薇卡 - 玛薇卡 # 玛薇卡 游戏《原神》及其衍生作品中的角色 外文名 Mavuika 别 名 火神（Pyro Archon） [2]、赫布里穆（Haborym） [14]、“基扬戈兹（领袖"
+        }
+      ],
+      "members": [
+        "genshin:10000106"
+      ]
+    },
+    {
+      "id": "genshin:10000125",
+      "en": "Columbina",
+      "zh": "哥伦比娅",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "少女",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E5%93%A5%E4%BC%A6%E6%AF%94%E5%A8%85%C2%B7%E5%B8%8C%E7%8F%80%E5%A1%9E%E8%8E%B1%E5%B0%BC%E5%A8%85/67050149?bst=1795686458.32c20fe845ea0a41#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "哥伦比娅·希珀塞莱尼娅 - 哥伦比娅·希珀塞莱尼娅 # 哥伦比娅·希珀塞莱尼娅 游戏《原神》及其衍生作品中的角色 哥伦比娅·希珀塞莱尼娅，米哈游出品的游戏《原神》及其衍生作品中的角色，司掌“霜月”的女神 [11]，曾任至冬国愚人众十一执行官第三席，代号“少女” [3]。 中文名 外文名 Columbina Hyposelenia 别 名 # 哥伦"
+        }
+      ],
+      "members": [
+        "genshin:10000125"
+      ]
+    },
+    {
+      "id": "genshin:10000128",
+      "en": "Varka",
+      "zh": "法尔伽",
+      "game": "原神",
+      "aliases": [
+        {
+          "name": "大团长",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/content/02202026/100710745.shtml#pc",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "原神：法尔伽动画短片官宣！全新概念神上线！火神立绘填坑，队长限时返场！ # 原神：法尔伽动画短片官宣！ 原神官方放出了大团长法尔伽的动画短片-正如骑士所愿，交代了法尔伽的一些之前剧情，借着和爱诺讲述之前遇到的故事，"
+        }
+      ],
+      "members": [
+        "genshin:10000128"
+      ]
+    },
+    {
+      "id": "zzz:1151",
+      "en": "Lucy (Zenless Zone Zero)",
+      "zh": "露西",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "露西亚娜",
+          "kind": "完整中文名或名称变体",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BB%9D%E5%8C%BA%E9%9B%B6%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8#%E5%B8%8C%E4%BA%BA#2",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "百科全书 - - 简·杜 ### 卡吕冬之子 - 露西亚娜·奥克希斯·提奥多·德·蒙特夫 - 简称“露西”，金发棒球少女。身边有着三只名为阿草、阿木"
+        }
+      ],
+      "members": [
+        "zzz:1151"
+      ]
+    },
+    {
+      "id": "zzz:1191",
+      "en": "Ellen",
+      "zh": "艾莲",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "艾莲·乔",
+          "kind": "完整中文名或名称变体",
+          "url": "https://www.9game.cn/juequling/9578758.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "绝区零角色鲨鱼娘怎么样 绝区零鲨鱼娘艾莲乔角色详解 - 手机游戏> 绝区零> 游戏攻略> 绝区零角色鲨鱼娘怎么样 绝区零鲨鱼娘艾莲乔角色详解 # 绝区零角色鲨鱼娘怎么样 绝区零鲨鱼娘艾莲乔角色详解 可能很多朋友还不知道鲨鱼娘是谁吧，她的原名叫“艾莲·乔”，大家还是习惯于叫她的外号，毕竟和角色整体的形象十分的符合，但是也不乏很多小伙伴对该角色"
+        }
+      ],
+      "members": [
+        "zzz:1191"
+      ]
+    },
+    {
+      "id": "zzz:1201",
+      "en": "Harumasa",
+      "zh": "悠真",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "浅羽悠真",
+          "kind": "完整中文名或名称变体",
+          "url": "https://moegirl.icu/%E6%B5%85%E7%BE%BD%E6%82%A0%E7%9C%9F#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "浅羽悠真 - 萌娘百科 万物皆可萌的百科全书 - 浅羽悠真 # 浅羽悠真 基本资料 本名 | 浅羽"
+        }
+      ],
+      "members": [
+        "zzz:1201"
+      ]
+    },
+    {
+      "id": "zzz:1221",
+      "en": "Yanagi",
+      "zh": "柳",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "月城柳",
+          "kind": "完整中文名或名称变体",
+          "url": "https://moegirl.icu/zh-hant/%E6%9C%88%E5%9F%8E%E6%9F%B3#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "月城柳 - 萌娘百科 萬物皆可萌的百科全書 # 月城柳 基本資料 本名 | 月城柳 外文名 | "
+        }
+      ],
+      "members": [
+        "zzz:1221"
+      ]
+    },
+    {
+      "id": "zzz:1261",
+      "en": "Jane",
+      "zh": "简",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "简·杜",
+          "kind": "完整中文名或名称变体",
+          "url": "https://baike.baidu.com/item/%E7%AE%80%C2%B7%E6%9D%9C/64644400?bst=1795408341.dcff2471743ffde7#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "简·杜 # 简·杜 游戏《绝区零》中的角色 简·杜，其名意为无名氏，与这位游走于黑白两道之间的希"
+        }
+      ],
+      "members": [
+        "zzz:1261"
+      ]
+    },
+    {
+      "id": "zzz:1271",
+      "en": "Seth",
+      "zh": "赛斯",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "赛斯·洛威尔",
+          "kind": "完整中文名或名称变体",
+          "url": "https://zzz.honeyhunterworld.com/1271-char/?lang=CN&ver=2_7_3",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "赛斯 | Zenless Zone Zero (ZZZ) Database Wiki ## 赛斯 (Test2)名字 | 赛斯 ---|--- Nickname | Seth 好友昵称 | 赛斯·洛威尔 Gender | 男 Height | 174 生日详情 | 4/8 阵营 | 刑侦特勤"
+        }
+      ],
+      "members": [
+        "zzz:1271"
+      ]
+    },
+    {
+      "id": "zzz:1281",
+      "en": "Piper",
+      "zh": "派派",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "派派·韦尔",
+          "kind": "完整中文名或名称变体",
+          "url": "https://mzh.moegirl.org.cn/%E6%B4%BE%E6%B4%BE%C2%B7%E9%9F%A6%E5%B0%94#2",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "派派·韦尔 - 派派·韦尔 # 派派·韦尔 派派·韦尔是由米哈游所制作的游戏《绝区零》及其衍生作品的"
+        }
+      ],
+      "members": [
+        "zzz:1281"
+      ]
+    },
+    {
+      "id": "zzz:1291",
+      "en": "Hugo",
+      "zh": "雨果",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "雨果·维拉德",
+          "kind": "完整中文名或名称变体",
+          "url": "https://baike.baidu.com/item/%E9%9B%A8%E6%9E%9C%C2%B7%E7%BB%B4%E6%8B%89%E5%BE%B7/65477544?bst=1795369081.9e9089e2b906c463#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "雨果·维拉德 # 雨果·维拉德 游戏《绝区零》中的角色 雨果·维拉德，游戏《绝区零》中的S级冰属性强攻"
+        }
+      ],
+      "members": [
+        "zzz:1291"
+      ]
+    },
+    {
+      "id": "zzz:1321",
+      "en": "Evelyn",
+      "zh": "伊芙琳",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "伊芙琳·舒瓦利耶",
+          "kind": "完整中文名或名称变体",
+          "url": "https://baike.baidu.com/item/%E4%BC%8A%E8%8A%99%E7%90%B3%C2%B7%E8%88%92%E7%93%A6%E5%88%A9%E8%80%B6/65212930?fromtitle=%E4%BC%8A%E8%8A%99%E7%90%B3&fromid=65214941&bst=1795269161.e513eb3dbfcc72f5#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "伊芙琳·舒瓦利耶 - 伊芙琳·舒瓦利耶 # 伊芙琳·舒瓦利耶 游戏《绝区零》中的角色 同义词伊芙琳（游戏《"
+        }
+      ],
+      "members": [
+        "zzz:1321"
+      ]
+    },
+    {
+      "id": "zzz:1411",
+      "en": "Yuzuha",
+      "zh": "柚叶",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "浮波柚叶",
+          "kind": "完整中文名或名称变体",
+          "url": "https://zh.moegirl.org.cn/%E6%B5%AE%E6%B3%A2%E6%9F%9A%E5%8F%B6#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "浮波柚叶 基本资料 本名 浮波柚叶 外文名 英：Ukinami Yuzuha 韩：우키나미 유즈하"
+        }
+      ],
+      "members": [
+        "zzz:1411"
+      ]
+    },
+    {
+      "id": "zzz:1441",
+      "en": "Manato",
+      "zh": "真斗",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "狛野真斗",
+          "kind": "完整中文名或名称变体",
+          "url": "https://app.ali213.net/gl/1701685.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "绝区零真斗上线时间 # 绝区零真斗上线时间 2025-10-11 15:24... 2、狛野真斗是一位火属性命破角色，普攻即可触发火伤。他的战斗风格，尤其是终结技的旋转斩击和爆炸特效，被"
+        }
+      ],
+      "members": [
+        "zzz:1441"
+      ]
+    },
+    {
+      "id": "zzz:1631",
+      "en": "Severian",
+      "zh": "赛维里安",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "赛维里安·洛威尔",
+          "kind": "完整中文名或名称变体",
+          "url": "https://zh.moegirl.org.cn/%E8%B5%9B%E7%BB%B4%E9%87%8C%E5%AE%89%C2%B7%E6%B4%9B%E5%A8%81%E5%B0%94#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "赛维里安·洛威尔 “ | 「治安局秩序督察，赛维里安·洛威尔。不必寒暄了，现在情况如何？」 | ” ——赛"
+        }
+      ],
+      "members": [
+        "zzz:1631"
+      ]
+    },
+    {
+      "id": "zzz:1641",
+      "en": "Phoenix (Zenless Zone Zero)",
+      "zh": "菲欧妮",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "菲欧妮·蕾法爱菈",
+          "kind": "完整中文名或名称变体",
+          "url": "https://m.weibo.cn/status/5342453989120213",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "22:35 来自 绝区零超话 绝区零班尼特+倒霉熊菲欧妮人设全纪录~！ 「不死」「不幸」 新一代倒霉熊 还没正式登场的菲欧妮，就这样已经在社群获得了诸多外号…… 菲欧妮·蕾法爱菈第一次在绝区零主线登场，就把自己活成了一部\"倒霉蛋编年史\"。 ### 豚豚米修_斯 ###"
+        }
+      ],
+      "members": [
+        "zzz:1641"
+      ]
+    },
+    {
+      "id": "endfield:4",
+      "en": "Arclight",
+      "zh": "弧光",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "伊库特",
+          "kind": "本名或别称",
+          "url": "https://baike.baidu.com/item/%E5%BC%A7%E5%85%89/65212852?bst=1795354195.5e0562af67437d3a#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "弧光 游戏《明日方舟：终末地》中的角色 # 弧光 弧光，本名伊库特，是游戏《明日方舟：终末地》中的角色，担任终末地工业的外勤干员与器械车辆技术顾问。 中文名"
+        }
+      ],
+      "members": [
+        "endfield:4"
+      ]
+    },
+    {
+      "id": "endfield:12",
+      "en": "Gilberta",
+      "zh": "洁尔佩塔",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "洁哥",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=47405190&page=2&rand=423",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "本家一直叫名字的再旅怎么叫 ## 明日方舟终末地 洁尔佩塔会叫她洁哥，但没人会叫她安洁莉娜 42 小羊 洁哥也是本家就这么叫了 所以是昵称直接继续用 提丰的话"
+        }
+      ],
+      "members": [
+        "endfield:12"
+      ]
+    },
+    {
+      "id": "endfield:14",
+      "en": "Wulfgard",
+      "zh": "狼卫",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "卡特洛",
+          "kind": "本名或别称",
+          "url": "https://zh.moegirl.org.cn/%e7%8b%bc%e5%8d%ab(%e7%bb%88%e6%9c%ab%e5%9c%b0)##1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "狼卫 - 萌娘百科 万物皆可萌的百科全书 - 本条目介绍的是《明日方舟：终末地》的登场角色 本条目介绍的是《明日方舟：终末地》的登场角色。 基本资料 代号 | 狼卫 Wulfgard ウルフガード 울프가드 本名 | 卡特洛·狼卫·卢皮诺[1] 别号 狼卫，本名卡特洛·狼卫·卢皮诺，是游戏《明日方舟：终末地》及其"
+        }
+      ],
+      "members": [
+        "endfield:14"
+      ]
+    },
+    {
+      "id": "endfield:43",
+      "en": "Pogranichnik",
+      "zh": "骏卫",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "小爷子",
+          "kind": "本名或别称",
+          "url": "https://zh.moegirl.org.cn/%E9%AA%8F%E5%8D%AB#3",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "骏卫 - 萌娘百科 万物皆可萌的百科全书 - 禁止添加官方未公开的游戏数据或信息 基本资料 代号 | 骏卫 Pogranichnik 本名 | 赫尔森 Khorsyn 别号 | 小爷子[2] 骏卫，原名赫尔森，是游戏《明日方舟：终末地》及其衍生作品的登场角色。 - 骏卫的代"
+        }
+      ],
+      "members": [
+        "endfield:43"
+      ]
+    },
+    {
+      "id": "endfield:44",
+      "en": "Ardelia",
+      "zh": "艾尔黛拉",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "小羊",
+          "kind": "外号或称号",
+          "url": "https://3g.ali213.net/gl/html/1741407.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "《明日方舟终末地》艾尔黛拉全方位培养攻略 # 《明日方舟终末地》艾尔黛拉全方位培养攻略 发布于 2026-01-28 11:14:45 艾尔黛拉（俗称小羊）是《明日方舟：终末地》中顶级的治疗与全能辅助，拥有强大的单体与群体治疗能力，其技能可为敌"
+        }
+      ],
+      "members": [
+        "endfield:44"
+      ]
+    },
+    {
+      "id": "endfield:53",
+      "en": "Liino",
+      "zh": "梨诺",
+      "game": "明日方舟：终末地",
+      "aliases": [
+        {
+          "name": "菈梵朵玛的晨星",
+          "kind": "外号或称号",
+          "url": "https://a.4399.cn/gl/53768606_359604.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "梨诺 - 干员演示-明日方舟:终末地-PC-4399手机游戏网 # 梨诺 - 干员演示 《明日方舟：终末地》 08-06 11:08 发布于 山东 # 梨诺 - 干员演示 梨诺，一位来自环塔商会的新锐偶像，自出道后便深受众人的喜爱，人称“菈梵朵玛的晨星”。 如今... # 梨诺 - 干员演示 《明日方舟：终末地》 08-06 11:08 发"
+        }
+      ],
+      "members": [
+        "endfield:53"
+      ]
+    },
+    {
+      "id": "ww:1503",
+      "en": "Verina",
+      "zh": "维里奈",
+      "game": "鸣潮",
+      "aliases": [
+        {
+          "name": "维神",
+          "kind": "外号或称号",
+          "url": "https://www.gcores.com/articles/191354",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "维里奈——君权天授的“维神” | 机核 GCORES ## 导言： 维里奈，人称“维神”，因早期深塔需求度过高又得外"
+        }
+      ],
+      "members": [
+        "ww:1503"
+      ]
+    },
+    {
+      "id": "ww:1104",
+      "en": "Lingyang",
+      "zh": "凌阳",
+      "game": "鸣潮",
+      "aliases": [
+        {
+          "name": "雪豹",
+          "kind": "外号或称号",
+          "url": "https://news.17173.com/content/02232026/001138992.shtml",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "热梗内容，有些梗真的是从开服一直火到了现在！ 一、雪豹 首先必然是咱们的雪豹，不少新玩家刚入坑时，都不理解，为什么称呼凌阳为雪豹，难道仅仅是因为外形，实则不然，雪豹这一绰号可以追溯至鸣潮内测阶段。 当时的凌阳凭借"
+        }
+      ],
+      "members": [
+        "ww:1104"
+      ]
+    },
+    {
+      "id": "ba:10000",
+      "en": "Aru",
+      "zh": "爱露",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "阿露",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E9%99%86%E5%85%AB%E9%AD%94%E7%88%B1%E9%9C%B2/62839245?bst=1795387581.873b70a79f78c9a3#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10000"
+      ]
+    },
+    {
+      "id": "ba:10008",
+      "en": "Neru",
+      "zh": "妮露",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "尼禄",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%e7%be%8e%e7%94%98%e5%a6%ae%e9%9c%b2/62839232?fromModule=lemma_inlink&bst=1795018672.e7d737b98f4d4fe7#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "美甘妮露 # 美甘妮露 美甘妮露，是游戏《蔚蓝档案》中的角色，别名有美甘尼禄、美甘宁瑠等，日文名美甘 ネル，由小清水亜美（日配）、韩娇娇（中配）等配音 [2] [7]"
+        }
+      ],
+      "members": [
+        "ba:10008"
+      ]
+    },
+    {
+      "id": "ba:10024",
+      "en": "Shiroko (Cycling)",
+      "zh": "白子（骑行）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "车白",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yldabluearchive/8466416.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10024"
+      ]
+    },
+    {
+      "id": "ba:10025",
+      "en": "Shun (Small)",
+      "zh": "瞬（小）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "小瞬",
+          "kind": "外号或称号",
+          "url": "https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&businessType=2&contentID=c4cdix&inviteCode=233VMSijTh8",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "[小影/角色介绍及评价]心奈、瞬、纱绫（便服）、瞬（小）｜蔚蓝档案｜腾讯频道 [小影/角色介绍及评价]心奈、瞬、纱绫（便服）、瞬（小） 瞬 绰号：大瞬（前排单体输出兼辅助） 瞬（小） 属性：爆发/轻装甲（前排单体输出） 画师：9** 绰号：小瞬，幼瞬 私... 2024-08-13 [小影/角色介绍及评价]心奈、瞬、纱绫（便服）、瞬"
+        }
+      ],
+      "members": [
+        "ba:10025"
+      ]
+    },
+    {
+      "id": "ba:10026",
+      "en": "Neru (Bunny)",
+      "zh": "妮露（邦妮）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "兔尼禄",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%e7%be%8e%e7%94%98%e5%a6%ae%e9%9c%b2/62839232?fromModule=lemma_inlink&bst=1795018672.e7d737b98f4d4fe7#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10026"
+      ]
+    },
+    {
+      "id": "ba:10027",
+      "en": "Karin (Bunny)",
+      "zh": "花凛（邦妮）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "兔花凛",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=29561979&rand=394#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "格赫娜学院 千禧年学院 兔尼禄：尼禄的兔女郎版本 花凛/花凛 黑皮女仆/黑皮：顾名思义，黑皮的女仆 黑皮狙：顾名思义，(以下略) 花凛(兔女郎) 兔花凛：花凛的兔女郎版本 黑兔：看颜色说话 # [资讯] 学生常见称号汇总 ## 蔚蓝档案 阿比"
+        }
+      ],
+      "members": [
+        "ba:10027"
+      ]
+    },
+    {
+      "id": "ba:10045",
+      "en": "Hoshino (Swimsuit)",
+      "zh": "星野（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "水星野",
+          "kind": "外号或称号",
+          "url": "https://kivo.wiki/data/character/42",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "小鸟游 星野 (泳装) | 基沃托斯古书馆 ~蔚蓝档案与百科的奇迹~ 小鸟游 星野 最后编辑于: 2026/10/11 11:02:04 三年生 阿比多斯高级中学所属，为了追求悠闲夏日，而来到无人岛的对策委员会委员长。 所属组织 阿比... 别名 水星野，水星，水大叔，水叔 原皮 泳装 小鸟游 星野 最后编辑于: 2026/10/11 11:"
+        }
+      ],
+      "members": [
+        "ba:10045"
+      ]
+    },
+    {
+      "id": "ba:10047",
+      "en": "Chise (Swimsuit)",
+      "zh": "千世（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "水千世",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=29561979&rand=394#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10047"
+      ]
+    },
+    {
+      "id": "ba:10066",
+      "en": "Aris (Maid)",
+      "zh": "爱丽丝（女仆）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "女仆爱丽丝",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E5%A4%A9%E7%AB%A5%E6%84%9B%E9%BA%97%E7%B5%B2?bst=1792510326.3f3294ab661b26e0#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10066"
+      ]
+    },
+    {
+      "id": "ba:10071",
+      "en": "Miyako (Swimsuit)",
+      "zh": "宫子（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "水宫子",
+          "kind": "外号或称号",
+          "url": "https://kivo.wiki/data/character/280?mode=appreciation",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:10071"
+      ]
+    },
+    {
+      "id": "ba:10079",
+      "en": "Misaka Mikoto",
+      "zh": "御坂美琴",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "炮姐",
+          "kind": "本名或别称",
+          "url": "https://mobile.moegirl.org.cn/%E5%BE%A1%E5%9D%82%E7%BE%8E%E7%90%B4(%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88)#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "御坂美琴 本条目介绍的是《蔚蓝档案》中登场的联动角色。 学生档案 基本资料 本名 (Misaka Mikoto) 译名 御坂美琴 别号 炮姐 御坂美琴同时也是本家中御坂妹妹的武器原型是比利时FN（Fabrique National"
+        }
+      ],
+      "members": [
+        "ba:10079"
+      ]
+    },
+    {
+      "id": "ba:10086",
+      "en": "Hina (Dress)",
+      "zh": "日奈（礼服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "礼奈",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/index.php?title=%E7%A9%BA%E5%B4%8E%E9%98%B3%E5%A5%88&oldid=1457039#2",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "阳奈 基本资料 本名 | 译名 | 空崎阳奈 空崎日奈 别号 | 委员长、大可爱 礼奈（礼服） 空崎阳奈是Nexon发行的游戏《蔚蓝档案》及其衍生作品中的登场角色。 ### 礼"
+        }
+      ],
+      "members": [
+        "ba:10086"
+      ]
+    },
+    {
+      "id": "ba:10098",
+      "en": "Hoshino (Armed)",
+      "zh": "星野（武装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "战叔",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=2&tid=40970998&rand=746",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "[日服]来收集下临战星野(临战)和白子*恐怖的外号/简称吧 帚星或者临战呗。 临战星野(肘击型/耐摔型) 星野有3个年级段所以就是小叔、中叔、大叔，那武装到牙齿的星野就叫战叔喽 白子无可置疑的就是黑子，各方面意义上都配得上这个名字 比较通用的还是用战星野，攻星野，"
+        }
+      ],
+      "members": [
+        "ba:10098",
+        "ba:10099"
+      ]
+    },
+    {
+      "id": "ba:10100",
+      "en": "Shiroko*Terror",
+      "zh": "白子＊恐怖",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "黑子",
+          "kind": "本名或别称",
+          "url": "https://www.hpoi.net/charactar/91840",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "白子＊恐怖 | Hpoi手办维基 动漫模玩百科资料库 白子＊恐怖 原名： シロコ＊テラー 别名： 白子 白子（恐怖） シロコ＊テラー Shiroko * TERROR 黑子 - 别名： 白子 - 第二中文名： 白子（恐怖） - 纯假名： Shiroko * TE"
+        }
+      ],
+      "members": [
+        "ba:10100"
+      ]
+    },
+    {
+      "id": "ba:13006",
+      "en": "Mutsuki (Blue Archive)",
+      "zh": "睦月",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "无月",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=29561979&rand=394#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:13006"
+      ]
+    },
+    {
+      "id": "ba:13010",
+      "en": "Yuuka",
+      "zh": "优香",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "管账婆",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/news/8005762.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "蔚蓝档案优香强度怎么样 蔚蓝档案优香介绍 # 蔚蓝档案优香强度怎么样 蔚蓝档案优香介绍 也给她带来了各种外号。 因对游戏研究会和黑客部的整日无所事事缺滥用资金的行为不支持并削减经费，引发了成员的惧怕和不满，从而造就了“100KG”事件。 优香最有名的称呼有三个，管账婆，100KG和没包人。管账婆值得是玩家所扮演的角色一直以来资金都被优香管理的死死的，久而久"
+        }
+      ],
+      "members": [
+        "ba:13010"
+      ]
+    },
+    {
+      "id": "ba:16005",
+      "en": "Tsurugi (Swimsuit)",
+      "zh": "鹤城（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "水鹤城",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=29561979&rand=394#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:16005"
+      ]
+    },
+    {
+      "id": "ba:20027",
+      "en": "Shiroko (Swimsuit)",
+      "zh": "白子（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "水白子",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/yldabluearchive/8466416.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "ba:20027"
+      ]
+    },
+    {
+      "id": "ba:20030",
+      "en": "Haruna (Track)",
+      "zh": "晴奈（体操服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "体操晴奈",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?tid=37720990&rand=686",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "[闲聊杂谈] 体操服晴奈 # [闲聊杂谈] 体操服晴奈 ## 蔚蓝档案 UID:60992860 60992860 可以说，这半睁的眼就是花子同款眼神，一看就知道为师要被吃干抹净了 [原帖] 花子是很标准很特色的媚，体操晴奈这半眯着眼还眯成大小眼还带点斗鸡眼，是傻还是憨我不好说，和原本的高贵气质完全不沾边了 # "
+        }
+      ],
+      "members": [
+        "ba:20030"
+      ]
+    },
+    {
+      "id": "az:10126",
+      "en": "Eldridge",
+      "zh": "埃尔德里奇",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "举高高",
+          "kind": "外号或称号",
+          "url": "https://www.9game.cn/news/1900636.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "碧蓝航线埃尔德里奇人设资料公开 # 碧蓝航线埃尔德里奇人设资料公开 碧蓝航线埃尔德里奇又名举高高，是玩家最容易获得的金皮驱逐舰。 碧蓝航线埃尔德里奇设定 虽然会放电，但是却异常可爱，还会"
+        }
+      ],
+      "members": [
+        "az:10126"
+      ]
+    },
+    {
+      "id": "az:10205",
+      "en": "Helena",
+      "zh": "海伦娜",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "海妈",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=2&tid=40201984&rand=938",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "氵]黄鸡冷知识，碧蓝航线的logo是港区后宫之一的海伦娜 # [杂谈氵]黄鸡冷知识，碧蓝航线的logo是港区后宫之一的海伦娜 海妈来源于舰R 因为强度离谱，当初打不过boss得靠她解决，新手时期由她带大，所以海妈外号被传"
+        }
+      ],
+      "members": [
+        "az:10205"
+      ]
+    },
+    {
+      "id": "az:10208",
+      "en": "San Diego",
+      "zh": "圣戴安娜",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "圣地亚哥",
+          "kind": "外号或称号",
+          "url": "https://ngabbs.com/read.php?page=1&tid=38009702&rand=117",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "圣戴安娜真的太强了 # 圣戴安娜真的太强了 ## 碧蓝航线 2023-10-13 02:33 圣地亚哥的和谐名…… [原帖] 这是啥船 圣地亚哥的和谐名 不不不，更早是叫：圣杯战争！ (除了圣"
+        }
+      ],
+      "members": [
+        "az:10208"
+      ]
+    },
+    {
+      "id": "az:10209",
+      "en": "Cleveland",
+      "zh": "克利夫兰",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "克爹",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E5%85%8B%E5%88%A9%E5%A4%AB%E8%98%AD/22906101?bst=1790958629.ba586aae9276f8c0#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "克利夫兰 # 克利夫兰 游戏《碧蓝航线》中的角色 克利夫兰是游戏《碧蓝航线》中的角色。 克利夫兰是一名白鹰阵营的精锐级轻巡舰娘，原型为美国海军克利夫兰级轻巡洋舰1号舰。 [2-4] 中文名 克利夫兰 外文名 USS Cleveland 别 名 克爹 碧蓝航线 ## 角色台词 分类 | 台词 # 克利夫兰 游戏《碧蓝航线》中的角色 克利夫"
+        }
+      ],
+      "members": [
+        "az:10209"
+      ]
+    },
+    {
+      "id": "az:10703",
+      "en": "Saratoga",
+      "zh": "萨拉托加",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "小加加",
+          "kind": "外号或称号",
+          "url": "https://mzh.moegirl.org.cn/User:%E7%94%9C%E7%9A%84%E7%99%BD%E8%90%9D%E5%8D%9C/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF/%E6%A2%97#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "航线/梗 - 梗虽好玩，可不要滥用哦 ## 锉刀 萨拉托加因为外貌与三司绫濑相似，也获得“锉刀”的外号。...后来由于萨拉托加在一众巨乳航母中胸部显得格格不入，因此后来也用锉刀说萨拉托加胸小。 ## 小加加 萨拉托加因为是游戏和国服官号的看板娘，因此被大家亲切的称呼为“小加加”锉刀 ## 锉刀 "
+        }
+      ],
+      "members": [
+        "az:10703"
+      ]
+    },
+    {
+      "id": "az:20501",
+      "en": "Queen Elizabeth",
+      "zh": "伊丽莎白女王",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "傻白",
+          "kind": "本名或别称",
+          "url": "https://moegirl.icu/zh-hant/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF:%E4%BC%8A%E4%B8%BD%E8%8E%8E%E7%99%BD%E5%A5%B3%E7%8E%8B#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "女王 艦船資料 本名 | 伊麗莎白女王 別名 | 傻白 伊麗莎白女王（伊丽莎白女王，Queen Elizabeth，クイーン・エリザベス，퀸 엘리자베스）是由蠻啾網絡、勇仕"
+        }
+      ],
+      "members": [
+        "az:20501"
+      ]
+    },
+    {
+      "id": "az:20505",
+      "en": "King George V",
+      "zh": "英王乔治五世",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "乔五",
+          "kind": "外号或称号",
+          "url": "https://www.sohu.com/a/352333292_732319",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "不忘迫害锉刀怪 2019-11-08 00:32 英王乔治五世：大哥大/乔五 乔五这个外号就是简称，这个大家都懂。大哥大纯粹是因为按照辈分排的原因，因为威尔士亲王已经"
+        }
+      ],
+      "members": [
+        "az:20505"
+      ]
+    },
+    {
+      "id": "az:40123",
+      "en": "Z23",
+      "zh": "Z23（碧蓝航线）",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "尼米",
+          "kind": "本名或别称",
+          "url": "https://www.bilibili.com/opus/569144189623414073#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "碧蓝航线——Z23第二期 - 目录 碧蓝航线——Z23第二期 枯屿- 2021年09月11日 17:30 # 基础资料 本名：Z23 别名：尼米、23、尼米教师、翻滚大师、Z404、查无此船 # 简介 以上资料来自萌娘百科和哔哩哔哩w"
+        }
+      ],
+      "members": [
+        "az:40123"
+      ]
+    },
+    {
+      "id": "az:40502",
+      "en": "Tirpitz",
+      "zh": "提尔比茨",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "提子",
+          "kind": "外号或称号",
+          "url": "http://jump2.bdimg.com/p/5773068806?pid=120564958397&cid=#120564958397",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "太太，妹妹，都在说谁呀，萌新一脸懵逼 不，我都叫她提子 自行百度 提尔比茨二战时被称为孤独的北海女王，但整个二战就没出站过几次，基本都是待在北海基地。并且因为隔壁舰"
+        }
+      ],
+      "members": [
+        "az:40502"
+      ]
+    },
+    {
+      "id": "az:10709",
+      "en": "Essex",
+      "zh": "埃塞克斯",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "饺子",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF:%E5%9F%83%E5%A1%9E%E5%85%8B%E6%96%AF#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "埃塞克斯 - 萌娘百科 万物皆可萌的百科全书 # 埃塞克斯 舰船资料 别名 | 隔月刊正规空母、饺子、\"Fightin'est Ship in The Fleet\"（舰队中最能打的船） 埃塞"
+        }
+      ],
+      "members": [
+        "az:10709"
+      ]
+    },
+    {
+      "id": "az:70502",
+      "en": "Sovetsky Soyuz",
+      "zh": "苏维埃同盟",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "苏盟",
+          "kind": "本名或别称",
+          "url": "https://wiki.biligame.com/blhx/%E6%98%B5%E7%A7%B0%E6%9C%AF%E8%AF%AD%E6%9F%A5%E8%AF%A2?useskin=936#3",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "过渡的极优解），而其色彩形象又与三幻神相对应 - 苏盟/苏联 - 指苏维埃同盟，简称。 - 苏白、苏俄 - 分别指苏维埃贝拉罗斯和苏维埃罗西亚，因两船原名分别为“苏维埃"
+        }
+      ],
+      "members": [
+        "az:70502"
+      ]
+    },
+    {
+      "id": "az:70505",
+      "en": "Sovetskaya Rossiya",
+      "zh": "苏维埃俄罗斯",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "苏俄",
+          "kind": "本名或别称",
+          "url": "https://wiki.biligame.com/blhx/%E6%98%B5%E7%A7%B0%E6%9C%AF%E8%AF%AD%E6%9F%A5%E8%AF%A2?useskin=936#3",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "az:70505"
+      ]
+    },
+    {
+      "id": "az:80501",
+      "en": "Richelieu",
+      "zh": "黎塞留",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "黎姐",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/Special:%E7%A7%BB%E5%8A%A8%E7%89%88%E5%B7%AE%E5%BC%82/1247217",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "碧蓝航线:黎塞留：修订间差异 # 碧蓝航线:黎塞留：修订间差异 同步自moegirl.icu的同名页面 小 （搬运/同步... |本名= |本名=Richelieu |别名=黎姐、枢机卿（大人） |舰级=黎塞留级战列舰1号舰 黎塞留 Richelieu # 碧蓝航线:"
+        }
+      ],
+      "members": [
+        "az:80501"
+      ]
+    },
+    {
+      "id": "az:20509",
+      "en": "Howe",
+      "zh": "豪",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "豪哥",
+          "kind": "完整中文名或名称变体",
+          "url": "https://game.xiaomi.com/viewpoint/1403972829_1645380731074_13#2",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "克公爵，因为是大哥的弟弟(妹妹)所以是二哥 三妹/豪哥：指豪，三妹是因为是约克公爵的妹妹，因为威尔士叫大哥，约克公爵叫二哥，豪的气质又很女友所以"
+        }
+      ],
+      "members": [
+        "az:20509"
+      ]
+    },
+    {
+      "id": "az:1040001",
+      "en": "Kizuna AI",
+      "zh": "绊爱",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "爱酱",
+          "kind": "外号或称号",
+          "url": "https://www.baike.com/wikiid/8482407970542255321?source=search#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "绊爱-快懂百科 - 编辑社区 # 绊爱 虚拟YouTuber 基本信息 中文名 绊爱[1][2][3] 外文名 キズナアイKizuna AI[1] 别名 爱酱、亲分[1] 发卡为粉红色的心型，绊爱将其称为“晃悠悠（ぴょこぴょこ）”。 碧蓝航线（重巡"
+        }
+      ],
+      "members": [
+        "az:1040001"
+      ]
+    },
+    {
+      "id": "az:1050001",
+      "en": "Shirakami Fubuki",
+      "zh": "白上吹雪",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "小狐狸",
+          "kind": "外号或称号",
+          "url": "https://wapbaike.baidu.com/item/%E7%99%BD%E4%B8%8A%E5%90%B9%E9%9B%AA/24134411#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "az:1050001"
+      ]
+    },
+    {
+      "id": "az:1050002",
+      "en": "Tokino Sora",
+      "zh": "时乃空",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "空妈",
+          "kind": "外号或称号",
+          "url": "https://shouyou.3dmgame.com/gl/162801.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "《碧蓝航线》时乃空属性技能图鉴 # 《碧蓝航线》时乃空属性技能图鉴 时间：2019-11-27 14:00:32 - 来源：3DM整理 - 作者：近在眼前 时乃空作为hololive所属成员，此次联动将化身SSR航母加入港区！Hololive最初的虚拟偶像，人称空妈，超级牌面，虽然把粉丝当空友，但是很多人都想当逆子。 # 《碧蓝航线》时乃空属性技能图鉴 "
+        }
+      ],
+      "members": [
+        "az:1050002"
+      ]
+    },
+    {
+      "id": "az:1050003",
+      "en": "Minato Aqua",
+      "zh": "凑阿库娅",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "阿夸",
+          "kind": "外号或称号",
+          "url": "https://m.ali213.net/news/191125/133473.html#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "海之女仆 《碧蓝航线》凑阿库娅联动皮肤立绘欣赏 ### 凑阿库娅「海之女仆」 【换装相关】 1.凑阿库娅是《碧蓝航线》x“Hololive”联动企划中上线的SSR潜艇，因为阿库娅谐音的原因也被人成为“阿夸”。 2.换装和原皮相比将潜艇的穿着换为了阿夸日常的女仆装，顺带换了一个姿势。 ### 凑"
+        }
+      ],
+      "members": [
+        "az:1050003"
+      ]
+    },
+    {
+      "id": "az:1050004",
+      "en": "Natsuiro Matsuri",
+      "zh": "夏色祭",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "祭妹",
+          "kind": "外号或称号",
+          "url": "https://a.9game.cn/bilanhangxian/3880350.html",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "az:1050004"
+      ]
+    },
+    {
+      "id": "az:1110004",
+      "en": "Golden Darkness",
+      "zh": "金色暗影",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "小暗",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E9%87%91%E8%89%B2%E6%9A%97%E5%BD%B1/65115818?fromModule=disambiguation&bst=1794318242.cba460b4f0f33b64",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "金色暗影 # 金色暗影 手机游戏《碧蓝航线》中的角色 中文名 金色暗影 外文名 金色の闇 别 名 伊芙、小暗 登场作品 ## 角色经历 ## 人物关系 金色暗影在菈菈、梨斗的帮助下多次脱险，因而对菈"
+        }
+      ],
+      "members": [
+        "az:1110004"
+      ]
+    },
+    {
+      "id": "hi3:3",
+      "en": "Bronya Zaychik",
+      "zh": "布洛妮娅·扎伊切克",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "板鸭",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?title=%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85%C2%B7%E6%89%8E%E4%BC%8A%E5%88%87%E5%85%8B(%E5%B4%A9%E5%9D%8F3)&diff=720479&oldid=715356#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "布洛妮娅·扎伊切克(崩坏3)：修订间差异 # 布洛妮娅·扎伊切克(崩坏3)：修订间差异 人物信息 外文名 | Bronya Zaychik 别称 | 超合金布狼牙、重装小兔19C ### 名字读法 也就是板鸭。 Броня Зайчик在俄语中指重装小兔。 ### 板鸭 Bronya作为“邦娅”读"
+        }
+      ],
+      "members": [
+        "hi3:3"
+      ]
+    },
+    {
+      "id": "hi3:5",
+      "en": "Yae Sakura",
+      "zh": "八重樱",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "嘤嘤嘤",
+          "kind": "外号或称号",
+          "url": "https://game.xiaomi.com/viewpoint/1359077112_1674875252299_100",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": " 崩坏3那些奇奇怪怪的角色外号究竟从哪里来的？ 而八重樱由于外表非常可爱，所以也是外号环绕，因为太可爱了，所以谐音梗八重嘤嘤嘤算是一个首先就是谐音梗八重嘤，之后就是随着几个不同形态的八重樱而诞生的诸如火八、神八和很容"
+        }
+      ],
+      "members": [
+        "hi3:5"
+      ]
+    },
+    {
+      "id": "hi3:6",
+      "en": "Theresa Apocalypse",
+      "zh": "德丽莎·阿波卡利斯",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "德丽傻",
+          "kind": "外号或称号",
+          "url": "https://wapbaike.baidu.com/item/%E5%BE%B7%E4%B8%BD%E8%8E%8E%C2%B7%E9%98%BF%E6%B3%A2%E5%8D%A1%E5%88%A9%E6%96%AF/19879328?structureClickId=19879328&structureId=5c986f7012cf37feacc8f00a&structureItemId=06a4e94f58842e80ede884b2&lemmaFrom=starMapTop&fromModule=lemma_starMap-top#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quoteOmitted": "同一来源的引用长度已达上限，保留链接"
+        }
+      ],
+      "members": [
+        "hi3:6"
+      ]
+    },
+    {
+      "id": "hi3:13",
+      "en": "Durandal",
+      "zh": "幽兰黛尔",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "呆鹅",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/%E5%B9%BD%E5%85%B0%E9%BB%9B%E5%B0%94#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "幽兰黛尔 # 幽兰黛尔 人物信息 比安卡·阿塔吉娜 幽兰黛尔、天命最强女武神 外文名 | Bianka Ataegina 别称 | 幽兰黛尔 呆鹅、 真琪（即真正的琪亚娜·卡斯兰娜的简称） 幽兰黛尔（日语：デュランダル）是miHoYo旗"
+        }
+      ],
+      "members": [
+        "hi3:13"
+      ]
+    },
+    {
+      "id": "hi3:16",
+      "en": "Elysia",
+      "zh": "爱莉希雅",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "粉色妖精小姐",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%88%B1%E8%8E%89%E5%B8%8C%E9%9B%85?bst=1795786994.3385380d9f5cb09e#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "爱莉希雅 # 爱莉希雅 手机游戏《崩坏3》中的角色 爱莉希雅，手机游戏《崩坏3》及其衍生作品中的角色，第一文明纪元抗崩坏组织逐火之蛾的逐火十三英桀之一，位次“Ⅱ” [3]，刻印为“真我”。 中文名 别 名 爱莉、真我、粉色妖精小姐♪、人之律者、始源之律者、无瑕之人 # 爱莉希雅 手机游戏《崩坏3》中的角色 爱莉希雅，手"
+        }
+      ],
+      "members": [
+        "hi3:16"
+      ]
+    },
+    {
+      "id": "hi3:17",
+      "en": "Natasha Cioara",
+      "zh": "娜塔莎·希奥拉",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "渡鸦",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E5%A8%9C%E5%A1%94%E8%8E%8E%C2%B7%E5%B8%8C%E5%A5%A5%E6%8B%89/58641197?fromModule=lemma_starMap&lemmaFrom=lemma_relation_starMap&structureId=5936ecdc0285cea02c407ae0&structureClickId=58641197&structureItemId=786fffe23a7481f00878b96b&lemmaIdFrom=58873675&bst=1794747887.8333e45aa0d7a546#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "娜塔莎·希奥拉 - 娜塔莎·希奥拉 # 娜塔莎·希奥拉 《崩坏3》中的角色 娜塔莎·希奥拉，手机游戏《崩坏3》及其衍生作品中的角色，世界蛇的干部，代号“渡鸦”。 Natasha Cioara 别 名 渡鸦、娜塔、苦艾、黑色渡渡鸟 ### 身份背景"
+        }
+      ],
+      "members": [
+        "hi3:17"
+      ]
+    },
+    {
+      "id": "hi3:18",
+      "en": "Mobius",
+      "zh": "梅比乌斯",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "蛇主",
+          "kind": "本名或别称",
+          "url": "https://moegirl.uk/index.php?title=%E6%A2%85%E6%AF%94%E4%B9%8C%E6%96%AF&variant=zh-hans#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "梅比乌斯 - 本站页面（多半）转载自萌娘百科的同名页面，依CC BY-NC-SA 4.0引入，贡献者可以在历史页查询 # 梅比乌斯 基本资料 本名 | 梅比乌斯 Mobius 别号 | 「无限」、蛇主、蛇蛇、绿色蛇精小姐、梅比乌斯阿姨奶奶（格蕾修称） 活动范围 | 世界蛇 梅比乌斯是米哈游"
+        }
+      ],
+      "members": [
+        "hi3:18"
+      ]
+    },
+    {
+      "id": "hi3:20",
+      "en": "Pardofelis",
+      "zh": "帕朵菲莉丝",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "猫猫",
+          "kind": "外号或称号",
+          "url": "https://moegirl.uk/index.php?title=%E5%B8%95%E6%9C%B5%E8%8F%B2%E8%8E%89%E4%B8%9D&variant=zh-hans#1#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "帕朵菲莉丝 # 帕朵菲莉丝 “ | 你可以叫我帕朵，也可以叫我菲莉丝，随你喜欢，哪个都行！ | ” 人物信息 帕朵菲莉丝 外文名 | Pardofelis 别称 | 帕朵、菲莉丝、老板娘、猫猫、 帕朵菲莉丝是米哈游旗下游戏《崩坏3》及其衍生作品的登场角色。 ## 简介 # 帕朵菲莉"
+        }
+      ],
+      "members": [
+        "hi3:20"
+      ]
+    },
+    {
+      "id": "hi3:34",
+      "en": "Coralie 6626 Planck",
+      "zh": "科拉莉·6626·普朗克",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "狗头军师",
+          "kind": "外号或称号",
+          "url": "https://baike.baidu.com/item/%E7%A7%91%E6%8B%89%E8%8E%89%C2%B76626%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B/63510550?bst=1793853191.fa4608eb4388c68a#1",
+          "verification": "DeepSeek搜索证据与模型归属核对，未经逐条人工确认",
+          "evidenceType": "搜索结果标题、摘要或片段；不是原网页逐字引用",
+          "quote": "科拉莉·6626·普朗克 # 科拉莉·6626·普朗克 她作为火星探索小队的A级女武神，身高165cm、体重53kg，其形象因兽耳与尾巴特征被玩家昵称为“狗头军师”。 中文名 角色称号 狗头军师 [7] ## 角色背景 ## 角色设定 其形象因兽耳与尾"
+        }
+      ],
+      "members": [
+        "hi3:34"
+      ]
+    }
+  ],
+  "libraryVersion": 4,
+  "sourceVersion": 3
+}
