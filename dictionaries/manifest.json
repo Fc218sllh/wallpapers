@@ -1,11 +1,11 @@
 {
   "format": "quiettheme-dictionary",
   "schemaVersion": 1,
-  "version": 1,
+  "version": 2,
   "file": "zh-en.tsv",
-  "count": 1097,
-  "bytes": 21617,
-  "sha256": "aeb12769ea0512970db829b900f02274715011e4c3dbf53fd1fa8f9ef8fcf5cc",
-  "updatedAt": "2026-12-02T17:15:48.0197892+00:00",
-  "notes": "\u7528\u6237\u5171\u4EAB\u7684\u4E2D\u82F1\u6587\u6807\u7B7E\u8BCD\u5E93\uFF1B\u4E2A\u4EBA\u4FEE\u8BA2\u4F18\u5148\u3002"
+  "count": 2677,
+  "bytes": 56725,
+  "sha256": "781c943fa38b3ce5333a781df22cbec7cfdf0eb33f2d0ef0bf9b7a4c5f538b53",
+  "updatedAt": "2026-12-05T11:19:46.6596449+00:00",
+  "notes": "九款游戏角色名录合并词库，含AI建议；个人修订优先。旧版保存在 dictionaries/versions/v1，译名不等于已验证站点标签。"
 }

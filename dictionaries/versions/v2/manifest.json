@@ -1,0 +1,11 @@
+{
+  "format": "quiettheme-dictionary",
+  "schemaVersion": 1,
+  "version": 2,
+  "file": "zh-en.tsv",
+  "count": 2677,
+  "bytes": 56725,
+  "sha256": "781c943fa38b3ce5333a781df22cbec7cfdf0eb33f2d0ef0bf9b7a4c5f538b53",
+  "updatedAt": "2026-12-05T11:19:46.6596449+00:00",
+  "notes": "九款游戏角色名录合并词库，含AI建议；个人修订优先。旧版保存在 dictionaries/versions/v1，译名不等于已验证站点标签。"
+}
