@@ -5,9 +5,9 @@
     "title": "Temporary verification"
   },
   "package": {
-    "url": "https://github.com/Fc218sllh/wallpapers/releases/download/untagged-b5e4e4c33d8871377567/qrm-original.bin",
-    "size": 32768,
-    "sha256": "511e3d789660b17e1365de904db2bc83b14d71810e6aabdc6b393b2b44c6faf2",
-    "assetId": 870488803
+    "url": "https://github.com/Fc218sllh/wallpapers/releases/download/untagged-b5e4e4c33d8871377567/qrm-replacement.bin",
+    "size": 49152,
+    "sha256": "608cd021b575cef297253b6c58bd637143d90e25dbffb276d59c9bfe0a331a43",
+    "assetId": 870495060
   }
 }
