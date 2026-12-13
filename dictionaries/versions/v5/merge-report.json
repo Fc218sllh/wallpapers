@@ -1,0 +1,97 @@
+{
+  "version": 5,
+  "status": "published",
+  "baseVersion": 4,
+  "translations": 2681,
+  "characters": 170,
+  "aliases": 174,
+  "newCharacters": 14,
+  "newAliases": 15,
+  "commonOrShortNames": 10,
+  "canonicalOrderVariants": 5,
+  "rejectedModelCharacters": 2,
+  "addedTranslations": [
+    {
+      "en": "Von Lycaon",
+      "zh": "莱卡恩"
+    }
+  ],
+  "retainedMeaningDifferences": [
+    {
+      "en": "Kiana Kaslana",
+      "old": "琪亚娜",
+      "characterZh": "琪亚娜·卡斯兰娜",
+      "handling": "保留旧汉英释义，角色全名另存于角色记录"
+    }
+  ],
+  "usage": {
+    "budgetCny": 8,
+    "knownPeakEstimateCny": 0.4401280000000003,
+    "conservativeUpperCny": 0.4401280000000003,
+    "promptTokens": 32044,
+    "completionTokens": 2630,
+    "successfulSearchRequests": 71,
+    "characters": 116,
+    "assessed": 116,
+    "finalized": 116,
+    "withNicknames": 16,
+    "nicknames": 17,
+    "pending": 52,
+    "counts": {
+      "明日方舟": {
+        "characters": 11,
+        "assessed": 11,
+        "withVerifiedNicknames": 2
+      },
+      "明日方舟：终末地": {
+        "characters": 1,
+        "assessed": 1,
+        "withVerifiedNicknames": 0
+      },
+      "原神": {
+        "characters": 4,
+        "assessed": 4,
+        "withVerifiedNicknames": 0
+      },
+      "崩坏：星穹铁道": {
+        "characters": 12,
+        "assessed": 12,
+        "withVerifiedNicknames": 0
+      },
+      "崩坏3": {
+        "characters": 5,
+        "assessed": 5,
+        "withVerifiedNicknames": 2
+      },
+      "绝区零": {
+        "characters": 3,
+        "assessed": 3,
+        "withVerifiedNicknames": 1
+      },
+      "鸣潮": {
+        "characters": 3,
+        "assessed": 3,
+        "withVerifiedNicknames": 0
+      },
+      "蔚蓝档案": {
+        "characters": 50,
+        "assessed": 50,
+        "withVerifiedNicknames": 10
+      },
+      "碧蓝航线": {
+        "characters": 27,
+        "assessed": 27,
+        "withVerifiedNicknames": 1
+      }
+    },
+    "pricing": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "note": "Token按峰值单价估算，搜索每次0.005元；请求前按2倍峰值预留，完成后按实际Token用量的峰值价格计入；保守上界含未完成请求全额预留，不等同平台账单。没有重复计费自动重试。联网核验由模型辅助，非逐条人工确认，不证明角色的所有外号或当前完整角色覆盖。"
+  },
+  "archiveVersions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "phoneDictionaryChanged": false
+}

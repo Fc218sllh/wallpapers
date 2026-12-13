@@ -1,0 +1,29 @@
+{
+  "format": "quiettheme-dictionary",
+  "schemaVersion": 1,
+  "version": 5,
+  "file": "zh-en.tsv",
+  "count": 2681,
+  "bytes": 56842,
+  "sha256": "caa19f98ecfee3bfe1c4b7dc017f08ce574ed43bbf06323b1fc1d42cc415b072",
+  "updatedAt": "2026-12-13T04:53:28.943Z",
+  "notes": "v5在v4基础上补充14个角色的15项称呼，其中5项为名称顺序变体；保留全部旧词条及v1至v4归档。",
+  "nicknames": {
+    "format": "quiettheme-nicknames",
+    "schemaVersion": 1,
+    "file": "character-nicknames.tsv",
+    "sourcesFile": "nickname-sources.json",
+    "count": 170,
+    "aliasCount": 174,
+    "bytes": 7718,
+    "sha256": "2b0f0279814b9120773a59d181324ce3093e67af6ceb6b2acac3bc40f5b93f4e",
+    "sourcesSha256": "bcd9747c83d9c0a4acbac5130dbe45dccac56c5d9b606ebca5b77cc4d39ccad3"
+  },
+  "bundle": {
+    "file": "dictionary.json",
+    "format": "quiettheme-unified-dictionary",
+    "schemaVersion": 1,
+    "bytes": 312922,
+    "sha256": "631741e683a8839eeee7192990150631e3897d389f055a7f80af745a745bcbc3"
+  }
+}

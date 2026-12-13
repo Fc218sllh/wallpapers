@@ -1,15 +1,15 @@
 {
   "format": "quiettheme-unified-dictionary",
   "schemaVersion": 1,
-  "version": 4,
+  "version": 5,
   "sourceVersions": {
-    "translations": 2,
-    "characters": 3
+    "base": 4,
+    "nicknameReview": "2026-12-13"
   },
   "counts": {
-    "translations": 2680,
-    "characters": 156,
-    "aliases": 159
+    "translations": 2681,
+    "characters": 170,
+    "aliases": 174
   },
   "translations": [
     {
@@ -9957,6 +9957,10 @@
       "zh": "伏尔加"
     },
     {
+      "en": "Von Lycaon",
+      "zh": "莱卡恩"
+    },
+    {
       "en": "Voroshilov",
       "zh": "伏罗希洛夫"
     },
@@ -13721,6 +13725,274 @@
       ],
       "members": [
         "hi3:34"
+      ]
+    },
+    {
+      "id": "arknights:char_002_amiya",
+      "en": "Amiya",
+      "zh": "阿米娅",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "兔兔",
+          "kind": "外号或称呼",
+          "url": "https://moegirl.uk/Special:%E7%A7%BB%E5%8A%A8%E7%89%88%E5%B7%AE%E5%BC%82/1381836#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        },
+        {
+          "name": "阿米驴",
+          "kind": "外号或称呼",
+          "url": "https://zh.moegirl.org.cn/%E9%98%BF%E7%B1%B3%E5%A8%85#8",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "arknights:char_002_amiya"
+      ]
+    },
+    {
+      "id": "arknights:char_1029_yato2",
+      "en": "Kirin R Yato",
+      "zh": "麒麟R夜刀",
+      "game": "明日方舟",
+      "aliases": [
+        {
+          "name": "麒麟夜刀",
+          "kind": "外号或称呼",
+          "url": "http://mp.weixin.qq.com/s?__biz=MzY4OTA2OTY0Mw==&mid=2247485688&idx=1&sn=b2dc6ca90725c873572932f7f9ef65b3#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "arknights:char_1029_yato2"
+      ]
+    },
+    {
+      "id": "zzz:1141",
+      "en": "Von Lycaon",
+      "zh": "莱卡恩",
+      "game": "绝区零",
+      "aliases": [
+        {
+          "name": "狼叔",
+          "kind": "外号或称呼",
+          "url": "https://moegirl.uk/%E7%BB%9D%E5%8C%BA%E9%9B%B6/%E7%94%A8%E8%AF%AD%E4%B8%8E%E6%A2%97#2",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "siteTag": "Von Lycaon",
+          "siteTagSource": "https://www.zerochan.net/Von+Lycaon",
+          "reviewNote": "使用Zerochan已核实标签Von Lycaon；原数据名Lycaon保留在formalEn字段。"
+        }
+      ],
+      "members": [
+        "zzz:1141"
+      ],
+      "formalEn": "Lycaon"
+    },
+    {
+      "id": "ba:10053",
+      "en": "Yuuka (Track)",
+      "zh": "优香（体操服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "体香",
+          "kind": "外号或称呼",
+          "url": "https://pd.qq.com/g/bluearchive/post/B_49a7a9660f390d001441152187266639110X60#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "ba:10053"
+      ]
+    },
+    {
+      "id": "ba:10054",
+      "en": "Mari (Track)",
+      "zh": "玛丽（体操服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "体玛",
+          "kind": "外号或称呼",
+          "url": "https://moegirl.icu/%e4%bc%8a%e8%90%bd%e7%8e%9b%e4%b8%bd#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "ba:10054"
+      ]
+    },
+    {
+      "id": "ba:10087",
+      "en": "Ako (Dress)",
+      "zh": "亚子（礼服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "礼服亚子",
+          "kind": "名称顺序变体",
+          "url": "https://mobile.moegirl.org.cn/%E5%A4%A9%E9%9B%A8%E4%BA%9A%E5%AD%90#3",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "reviewNote": "与已收录角色/形态中文名对应，作为名称顺序变体，不计作新增社区外号。"
+        }
+      ],
+      "members": [
+        "ba:10087"
+      ]
+    },
+    {
+      "id": "ba:10105",
+      "en": "Mari (Pop Idol)",
+      "zh": "玛丽（偶像）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "偶玛",
+          "kind": "外号或称呼",
+          "url": "https://kivo.wiki/data/character/498?mode=appreciation#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "ba:10105"
+      ]
+    },
+    {
+      "id": "ba:10116",
+      "en": "Saori (Dress)",
+      "zh": "纱织（礼服）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "礼服纱织",
+          "kind": "名称顺序变体",
+          "url": "https://moegirl.icu/zh-hans/%E9%94%AD%E5%89%8D%E7%BA%B1%E7%BB%87#2",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "reviewNote": "与已收录角色/形态中文名对应，作为名称顺序变体，不计作新增社区外号。"
+        }
+      ],
+      "members": [
+        "ba:10116"
+      ]
+    },
+    {
+      "id": "ba:13014",
+      "en": "Renge (Swimsuit)",
+      "zh": "莲华（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "泳装莲华",
+          "kind": "名称顺序变体",
+          "url": "https://zh.moegirl.org.cn/%e4%b8%8d%e7%a0%b4%e8%8e%b2%e5%8d%8e#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "reviewNote": "与已收录角色/形态中文名对应，作为名称顺序变体，不计作新增社区外号。"
+        }
+      ],
+      "members": [
+        "ba:13014"
+      ]
+    },
+    {
+      "id": "ba:20036",
+      "en": "Serika (Swimsuit)",
+      "zh": "芹香（泳装）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "泳装芹香",
+          "kind": "名称顺序变体",
+          "url": "https://www.9game.cn/yulandangan/11556961.html#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "reviewNote": "与已收录角色/形态中文名对应，作为名称顺序变体，不计作新增社区外号。"
+        }
+      ],
+      "members": [
+        "ba:20036"
+      ]
+    },
+    {
+      "id": "ba:20038",
+      "en": "Tomoe (Qipao)",
+      "zh": "巴（旗袍）",
+      "game": "蔚蓝档案",
+      "aliases": [
+        {
+          "name": "旗袍巴",
+          "kind": "名称顺序变体",
+          "url": "https://ngabbs.com/read.php?tid=45768795&topid=850810592&page=1&rand=217#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文",
+          "reviewNote": "与已收录角色/形态中文名对应，作为名称顺序变体，不计作新增社区外号。"
+        }
+      ],
+      "members": [
+        "ba:20038"
+      ]
+    },
+    {
+      "id": "az:10151",
+      "en": "Laffey II",
+      "zh": "拉菲II",
+      "game": "碧蓝航线",
+      "aliases": [
+        {
+          "name": "拉菲2",
+          "kind": "外号或称呼",
+          "url": "https://wiki.biligame.com/blhx/%E6%8B%89%E8%8F%B2II#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "az:10151"
+      ]
+    },
+    {
+      "id": "hi3:1",
+      "en": "Kiana Kaslana",
+      "zh": "琪亚娜·卡斯兰娜",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "草履虫",
+          "kind": "外号或称呼",
+          "url": "https://game.xiaomi.com/viewpoint/1359077112_1647510132430_9#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "hi3:1"
+      ]
+    },
+    {
+      "id": "hi3:7",
+      "en": "Fu Hua",
+      "zh": "符华",
+      "game": "崩坏3",
+      "aliases": [
+        {
+          "name": "班长",
+          "kind": "外号或称呼",
+          "url": "https://www.hpoi.net/charactar/70165#1",
+          "verification": "DeepSeek搜索及模型归属核对后，人工审阅所提供片段；未逐条阅读全文。",
+          "evidenceType": "搜索结果标题、摘要或片段；不是完整原文"
+        }
+      ],
+      "members": [
+        "hi3:7"
       ]
     }
   ]
